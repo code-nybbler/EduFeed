@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:16:59.553Z",
+ "generated": "2026-12-25T21:03:32.475Z",
  "cases": [
   {
    "id": "case:27c23132-7aa8-418a-8e65-c42c29454dbc",
@@ -487,6 +487,32 @@
    "date": "2026-08-24T00:00:00.000Z",
    "source": "CourtListener (Free Law Project)",
    "expires": "2027-08-24T00:00:00.000Z"
+  },
+  {
+   "id": "case:17bda887-0df8-4acd-a06c-0e2737a57f0a",
+   "status": "charged",
+   "court": "mad",
+   "docket": null,
+   "url": "https://www.justice.gov/usao-ma/pr/westwood-man-charged-bribing-former-manager-responsible-safety-boston-public-school",
+   "date": "2026-12-21T12:00:00.000Z",
+   "topic": "Public corruption",
+   "title": "Westwood Man Charged With Bribing Former Manager Responsible for Safety of Boston Public School Buses",
+   "extract": "BOSTON – The owner of a car and truck dealership in Foxboro, Mass., has been arrested and charged for allegedly bribing the Director of Fleet and Facilities for a company that managed the operations and maintenance of Boston Public Schools’ (BPS) fleet of school buses.  Brett Rodman, 63, of Westwood, Mass., was charged in a superseding indictment with one count of paying bribes to Muller as an agent of BPS, one…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-01-04T12:00:00.000Z"
+  },
+  {
+   "id": "case:ed29106d-b29e-4263-b9ec-f91681343cf0",
+   "status": "convicted",
+   "court": "cand",
+   "docket": null,
+   "url": "https://www.justice.gov/usao-ndca/pr/former-oakland-mayor-sheng-thao-thaos-longtime-partner-and-two-local-businessmen-0",
+   "date": "2026-12-22T12:00:00.000Z",
+   "topic": "Public corruption",
+   "title": "Former Oakland Mayor Sheng Thao, Thao’s Longtime Partner, and Two Local Businessmen Convicted of Bribery and Fraud Offenses",
+   "extract": "OAKLAND – A federal jury today convicted Mayor Sheng Thao, her longtime romantic partner Andre Jones, and local businessmen David Trung Duong and Andy Hung Duong of bribery and fraud offenses. The jury’s verdict follows a two-month trial before Chief U.S. District Judge Yvonne Gonzalez Rogers. According to the evidence presented at trial, in the weeks leading up to the City of Oakland mayoral election in November…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-22T12:00:00.000Z"
   }
  ],
  "withdrawn": []

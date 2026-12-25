@@ -1,1 +1,365 @@
-{ "generated": null, "items": [] }
+{
+ "generated": "2026-12-25T21:03:27.726Z",
+ "items": [
+  {
+   "id": "news:https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+   "feed": "nasa",
+   "title": "Christmas in Low Earth Orbit",
+   "extract": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit....\"",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
+   "url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+   "date": "2026-12-23T15:55:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/lmc-bar/",
+   "feed": "nasa",
+   "title": "Space Out in the Large Magellanic Cloud",
+   "extract": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+   "url": "https://www.nasa.gov/image-detail/lmc-bar/",
+   "date": "2026-12-22T15:57:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+   "feed": "nasa",
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "extract": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+   "date": "2026-12-21T19:57:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/iss075e0311075/",
+   "feed": "nasa",
+   "title": "Space Station Festivities",
+   "extract": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/iss075e0311075/",
+   "date": "2026-12-18T17:10:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+   "feed": "nasa",
+   "title": "Northern Coalsack Nebula",
+   "extract": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+   "date": "2026-12-17T17:15:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+   "feed": "nasa",
+   "title": "OSIRIS-APEX Sees Earth from a Distance",
+   "extract": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+   "url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+   "date": "2026-12-16T16:56:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/afs-8-101-1333/",
+   "feed": "nasa",
+   "title": "Great Egret at NASA Kennedy",
+   "extract": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
+   "url": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
+   "date": "2026-12-15T16:33:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+   "feed": "nasa",
+   "title": "Cyclones Spinning in Opposite Directions",
+   "extract": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+   "url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+   "date": "2026-12-14T19:09:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+   "feed": "nasa",
+   "title": "Close Black Hole Pair Confirmed by Chandra",
+   "extract": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
+   "url": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+   "date": "2026-12-11T15:18:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
+   "feed": "nasa",
+   "title": "Replica Spacesuit at Embassy of Italy",
+   "extract": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
+   "date": "2026-12-10T16:13:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/iss075e0292191/",
+   "feed": "nasa",
+   "title": "A Colorful View from the International Space Station",
+   "extract": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/iss075e0292191/",
+   "date": "2026-12-09T18:52:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
+   "feed": "nasa",
+   "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
+   "extract": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel).",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
+   "date": "2026-12-09T17:10:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+   "feed": "nasa",
+   "title": "NASA's Roman Space Telescope First Images Revealed",
+   "extract": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+   "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+   "date": "2026-12-07T23:13:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/afs-8-101-1331/",
+   "feed": "nasa",
+   "title": "Artemis III Crew Inspects Orion",
+   "extract": "The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
+   "date": "2026-12-04T17:21:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
+   "feed": "nasa",
+   "title": "Astronaut Installs IROSA",
+   "extract": "In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
+   "date": "2026-12-03T15:41:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/iss075e0279522/",
+   "feed": "nasa",
+   "title": "Approach Above Africa",
+   "extract": "The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
+   "date": "2026-12-02T18:18:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
+   "feed": "nasa",
+   "title": "Hubble Spots Sea of Stars",
+   "extract": "Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
+   "date": "2026-12-01T16:14:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+   "feed": "nasa",
+   "title": "Hubble Studies Galaxy Similar to Milky Way",
+   "extract": "A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair).",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+   "date": "2026-11-30T16:17:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/afs-8-101-1328/",
+   "feed": "nasa",
+   "title": "Artemis III Astronaut Andre Douglas Visits VAB",
+   "extract": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/afs-8-101-1328/",
+   "date": "2026-11-27T15:02:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/iss075e0274930/",
+   "feed": "nasa",
+   "title": "Eye of the Sahara",
+   "extract": "The Richat Structure, also known as the \"Eye of the Sahara,\" pictured from the International Space Station as it orbited above Africa, is an eroded geological dome about 100 million years old created by igneous activity and uplift in the nation of Mauritania.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0274930orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/iss075e0274930/",
+   "date": "2026-11-25T16:22:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/cas-a-webb-miri/",
+   "feed": "nasa",
+   "title": "Webb Reveals New Details in Supernova Remnant",
+   "extract": "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A. The composition of its dust provides clues to the structure of Cassiopeia A’s original star.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/cas-a-webb-miri.png",
+   "url": "https://www.nasa.gov/image-detail/cas-a-webb-miri/",
+   "date": "2026-11-24T16:52:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/jsc2026e426880/",
+   "feed": "nasa",
+   "title": "Studying Cancer Cells in Microgravity",
+   "extract": "The Encapsulate-1 investigation studies patient-derived tumor samples aboard the International Space Station to better understand how cancer cells move and interact in microgravity.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e426880orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/jsc2026e426880/",
+   "date": "2026-11-23T17:29:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/pia26804/",
+   "feed": "nasa",
+   "title": "NASA's Curiosity Mars Rover Collects Samples",
+   "extract": "This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/pia26804.jpg",
+   "url": "https://www.nasa.gov/image-detail/pia26804/",
+   "date": "2026-11-20T15:54:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/iss075e0267074/",
+   "feed": "nasa",
+   "title": "Lake Pelku",
+   "extract": "Lake Pelku (near center), on the Chinese side of the snow-capped Himalayas with Nepal on the adjacent side, is pictured from the International Space Station as it orbited above Asia.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0267074orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/iss075e0267074/",
+   "date": "2026-11-19T15:33:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/",
+   "feed": "nasa",
+   "title": "Empire State Building Goes Gold for Voyager",
+   "extract": "The Empire State Building is seen illuminated in gold to celebrate NASA's Voyager 1 spacecraft as it is about to pass one light-day away from Earth, a distance reached by no other human-made object, Tuesday, Nov. 17, 2026, in New York City.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55658604092-c6f0765cc5-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/",
+   "date": "2026-11-18T17:52:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/iss075e0253155/",
+   "feed": "nasa",
+   "title": "Space Selfie",
+   "extract": "NASA astronaut and Expedition 75 flight engineer Anil Menon takes an out-of-this-world “space selfie.”",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0253155orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/iss075e0253155/",
+   "date": "2026-11-17T16:52:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/11072026-ksc-max-power-airdotshow-2orig/",
+   "feed": "nasa",
+   "title": "Thunderbirds in Formation",
+   "extract": "U.S. Air Force Thunderbirds fighter jets pass overhead during the agency’s MAX POWER expo and air show on Saturday, Nov. 7, 2026, at NASA’s Kennedy Space Center in Florida.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/11072026-ksc-max-power-airdotshow-2orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/11072026-ksc-max-power-airdotshow-2orig/",
+   "date": "2026-11-16T18:35:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/",
+   "feed": "nasa",
+   "title": "Outbursts from a Massive Star",
+   "extract": "Using Chandra, astronomers have discovered a previously hidden black hole or neutron star companion that is triggering repeated outbursts from a giant, unstable star.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/at2016blu.jpg",
+   "url": "https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/",
+   "date": "2026-11-13T16:41:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/55640210122-dae9d5e6b9-o/",
+   "feed": "nasa",
+   "title": "Heart in the Sky at NASA Kennedy",
+   "extract": "The U.S. Air Force Thunderbirds create a heart-shaped smoke trail during a flight maneuver near NASA’s Vehicle Assembly Building during the agency’s MAX POWER expo and air show on Sunday, Nov. 8, 2026, at NASA’s Kennedy Space Center in Florida.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55640210122-dae9d5e6b9-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/55640210122-dae9d5e6b9-o/",
+   "date": "2026-11-12T19:14:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/photos-from-chapea-mission-2-arranged-around-boot-print/",
+   "feed": "nasa",
+   "title": "CHAPEA Crew Leaves a Mark",
+   "extract": "Photos of the CHAPEA Mission 2 crew are arranged around a boot print in the simulated Martian sand outside their habitat.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e425219orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/photos-from-chapea-mission-2-arranged-around-boot-print/",
+   "date": "2026-11-10T15:39:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/dec26/sapelo-island-50th.html",
+   "feed": "noaa",
+   "title": "National Ocean Service celebrates 50 years of Sapelo Island National Estuary Research Reserve",
+   "extract": "NOS Assistant Administrator Nicole LeBoeuf joined NOAA Administrator Dr. Neil Jacobs on December 4-5, 2026 to celebrate the Sapelo Island National Estuarine Research Reserve’s 50th Anniversary Summit & Community Celebration.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/dec26/sapelo-island-50th.html",
+   "date": "2026-12-09T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/dec26/major-nautical-charts-upgrade.html",
+   "feed": "noaa",
+   "title": "NOAA completes major upgrade for nautical charts",
+   "extract": "Electronic navigational charts improved for safety, consistency, and accuracy across U.S. waters",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/dec26/major-nautical-charts-upgrade.html",
+   "date": "2026-12-09T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/nov26/stephan-smith-ioos-director.html",
+   "feed": "noaa",
+   "title": "Stephan Smith to serve as next U.S. Integrated Ocean Observing System (IOOS) director",
+   "extract": "New leader to guide IOOS mission and the future of NOS’ modeling portfolio",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/nov26/stephan-smith-ioos-director.html",
+   "date": "2026-11-19T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/nov26/texas-water-level-station.html",
+   "feed": "noaa",
+   "title": "New water level station installed on Texas coast",
+   "extract": "Critical data collected supports public safety, promotes coastal resilience",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/nov26/texas-water-level-station.html",
+   "date": "2026-11-18T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/nov26/ngs-mount-rushmore.html",
+   "feed": "noaa",
+   "title": "NOAA’s National Spatial Reference System takes center stage at Mount Rushmore",
+   "extract": "Beta products and tools are now available for public review.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/nov26/ngs-mount-rushmore.html",
+   "date": "2026-11-06T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html",
+   "feed": "noaa",
+   "title": "California water levels break records",
+   "extract": "Above-normal high tides, warm waters, and El-Niño push water levels to new heights",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html",
+   "date": "2026-11-04T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/oct26/noaa-expands-CORA-dataset.html",
+   "feed": "noaa",
+   "title": "NOAA expands groundbreaking flood risk visualization capabilities",
+   "extract": "Data will now support the U.S. West Coast, Hawaii, and southern Alaska",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/oct26/noaa-expands-CORA-dataset.html",
+   "date": "2026-10-27T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/oct26/ocean-enterprise-grows.html",
+   "feed": "noaa",
+   "title": "New NOAA report shows U.S. ocean enterprise sector continues to grow",
+   "extract": "Read about the size and scope of the businesses that support observation, measurement, and forecasting of the ocean.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/oct26/ocean-enterprise-grows.html",
+   "date": "2026-10-22T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/oct26/ngs-hurricane-isaias.html",
+   "feed": "noaa",
+   "title": "Hurricane Isaias: Aerial Imagery",
+   "extract": "The National Geodetic Survey is collecting aerial damage assessment images in the aftermath of Hurricane Isaias.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/oct26/ngs-hurricane-isaias.html",
+   "date": "2026-10-13T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/oct26/ioos-ra-awards.html",
+   "feed": "noaa",
+   "title": "NOAA invests $45.7 million to improve ocean observing systems",
+   "extract": "New cooperative agreements will enable U.S. IOOS regional associations to operate regional coastal observing systems throughout U.S. waters.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/oct26/ioos-ra-awards.html",
+   "date": "2026-10-08T15:00:00.000Z"
+  }
+ ]
+}
