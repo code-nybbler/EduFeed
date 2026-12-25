@@ -10,10 +10,11 @@ const MAX_ATTEMPTS = 3;
  * Infinite feed for one filter. The component using this is keyed by the
  * filter, so changing the filter starts a fresh feed.
  *
- * "For you" and category feeds sample at random and never repeat. Tag, search and
- * nearby feeds walk through a fixed list: they keep a cursor per source plus a
- * buffer of fetched-but-not-yet-shown cards, and report `done` once all of it
- * has been shown.
+ * "For you" and category feeds sample at random. "For you" puts things never
+ * shown before first, and repeats older ones only when it would otherwise be
+ * empty. Tag, search and nearby feeds walk through a fixed list: they keep a
+ * cursor per source plus a buffer of fetched-but-not-yet-shown cards, and report
+ * `done` once all of it has been shown.
  */
 export function useFeed(profile, setProfile, filter, coords) {
   const [cards, setCards] = useState([]);
@@ -45,10 +46,10 @@ export function useFeed(profile, setProfile, filter, coords) {
 
       for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
         const p = profileRef.current;
-        // The main feed never repeats anything the user has ever been shown.
-        // Other feeds only avoid repeats within themselves.
+        // Nothing repeats within one visit. The main feed also skips what was shown on
+        // earlier visits, except on the last try: a repeat beats an empty feed.
         const exclude = new Set(sessionIds.current);
-        if (filter.type === 'all') p.seen.forEach((id) => exclude.add(id));
+        if (filter.type === 'all' && attempt < MAX_ATTEMPTS - 1) p.seen.forEach((id) => exclude.add(id));
 
         const { parts: fetched, errors } = await fetchParts(filter, {
           profile: p,

@@ -4,7 +4,7 @@ export const BATCH = 10;
 export const OTD_SLOTS = 1; // "On this day" cards per batch
 export const MEDIA_SLOTS = 2; // one Commons image and one Commons video
 export const NEARBY_SLOTS = 1; // a place near the user, when location is on
-export const NEWS_SLOTS = 3; // most agency news items in one batch
+export const NEWS_SLOTS = 10; // most agency news items in one batch
 export const CASE_SLOTS = 4; // most court cases in one batch (the Crime & Law feed)
 
 export const PART_KEYS = ['random', 'related', 'interest', 'otd', 'nearby', 'cases', 'news', 'images', 'videos'];

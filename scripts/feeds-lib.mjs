@@ -2,13 +2,19 @@
 
 export const FEEDS = [
   { feed: 'nasa', url: 'https://www.nasa.gov/feeds/iotd-feed/', images: true },
-  { feed: 'nasa', url: 'https://www.nasa.gov/news-release/feed/', images: false },
+  // `pages`: nasa.gov feeds can usually be paged back to older items.
+  ...['news-release', '', 'technology', 'aeronautics', 'missions/station', 'missions/artemis'].map((path) => ({
+    feed: 'nasa',
+    url: `https://www.nasa.gov/${path ? `${path}/` : ''}feed/`,
+    images: false,
+    pages: 5,
+  })),
   { feed: 'nih', url: 'https://www.nih.gov/news-releases/feed.xml', images: false },
   { feed: 'noaa', url: 'https://oceanservice.noaa.gov/rss/nosnews.xml', images: false },
 ];
 
-export const MAX_PER_FEED = 30;
-export const MAX_AGE_DAYS = 120;
+export const MAX_PER_FEED = 200;
+export const MAX_AGE_DAYS = 365;
 
 const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', copy: '©' };
 const decode = (s) =>
@@ -52,12 +58,19 @@ export function parseFeed(xml, { feed, images }) {
   });
 }
 
-/** `results` maps a feed id to its fresh items, or null if it failed (yesterday's are then kept). */
+/**
+ * Adds today's items to the ones already saved, so the collection grows beyond what a feed lists
+ * at any one moment. `results` maps a feed id to the items fetched today (empty if it failed).
+ */
 export function mergeNews(previous, results, now) {
   const oldest = new Date(Date.parse(now) - MAX_AGE_DAYS * 86400000).toISOString();
   return Object.entries(results).flatMap(([feed, fresh]) => {
-    const items = fresh ?? (previous.items ?? []).filter((i) => i.feed === feed);
-    return [...new Map(items.map((i) => [i.id, i])).values()]
+    const byId = new Map();
+    for (const item of [...(previous.items ?? []).filter((i) => i.feed === feed), ...fresh]) {
+      // The same story can be in several feeds: keep a picture if any copy had one.
+      byId.set(item.id, { ...item, image: item.image ?? byId.get(item.id)?.image ?? null });
+    }
+    return [...byId.values()]
       .filter((i) => i.date > oldest)
       .sort((a, b) => b.date.localeCompare(a.date))
       .slice(0, MAX_PER_FEED);

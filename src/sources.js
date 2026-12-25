@@ -111,6 +111,8 @@ async function forYou({ profile, exclude, coords }) {
 }
 
 async function byCategory(filter, { profile, exclude }) {
+  const off = hiddenSources(profile);
+  const newsCount = off.includes('wikipedia') && off.includes('commons') ? NEWS_SLOTS : 2;
   const category = categoryById(filter.id);
   if (!category) throw new Error('Unknown category.');
   const { errors, safe } = collector();
@@ -123,7 +125,7 @@ async function byCategory(filter, { profile, exclude }) {
     safe(fetchCommonsVideos(1, pick(keywordsOf(category)))),
     category.cases ? safe(fetchCases(CASE_SLOTS, exclude, hiddenSources(profile))) : [],
     safe(
-      fetchNews(2, {
+      fetchNews(newsCount, {
         exclude,
         hidden: hiddenSources(profile),
         topics: [category.id, ...childrenOf(category.id).map((c) => c.id)],
