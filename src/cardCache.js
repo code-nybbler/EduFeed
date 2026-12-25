@@ -1,6 +1,6 @@
 // Saved posts are stored as small records (see profile.js). This module brings
-// the full cards back: it fetches them by id from Wikipedia and Commons, in
-// batches, and remembers them for the rest of the session.
+// the full cards back: it fetches them by id from Wikipedia, Commons and the
+// court case file, in batches, and remembers them for the rest of the session.
 //
 // Each id is in one of these states:
 //   - a card in the cache      ready
@@ -12,6 +12,7 @@
 
 import { fetchArticlesByIds } from './wiki.js';
 import { fetchCommonsByIds } from './commons.js';
+import { fetchCasesByIds } from './cases.js';
 
 export const CHUNK = 20; // Wikipedia returns extracts for at most 20 pages per request
 
@@ -75,6 +76,7 @@ export async function hydrate(records) {
   await Promise.all([
     ...chunks(ids('article')).map((part) => load(part, fetchArticlesByIds)),
     ...chunks(ids('media')).map((part) => load(part, fetchCommonsByIds)),
+    ...chunks(ids('case')).map((part) => load(part, fetchCasesByIds)),
   ]);
 }
 

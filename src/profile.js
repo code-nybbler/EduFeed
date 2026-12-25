@@ -45,10 +45,13 @@ export function normalizeProfile(stored) {
  */
 export function toRecord(card, at = Date.now()) {
   const kind = card.kind ?? 'article';
-  const record = { id: card.id, kind, title: card.title, at };
+  const record = { id: card.id, kind, title: storedTitle(card), at };
   if (kind === 'otd') record.snapshot = card;
   return record;
 }
+
+// A court case's headline can name someone whose charges are later dropped, so it is never stored.
+const storedTitle = (card) => (card.kind === 'case' ? 'Court case' : card.title);
 
 // Older versions kept every saved card in full, in an object keyed by id.
 function normalizeSaved(saved) {
@@ -66,6 +69,7 @@ export function kindOfId(id) {
   const s = String(id);
   if (s.startsWith('commons:')) return 'media';
   if (s.startsWith('otd:')) return 'otd';
+  if (s.startsWith('case:')) return 'case';
   return 'article';
 }
 
@@ -117,7 +121,7 @@ export function toggleLike(profile, card) {
   // `kind` (and `snapshot` for "On this day") is what the Liked tab needs to bring the post back by id.
   const kind = card.kind ?? 'article';
   likes[card.id] = {
-    title: card.title,
+    title: storedTitle(card),
     seed: card.seedTitle === undefined ? card.title : card.seedTitle,
     at: Date.now(),
     kind,

@@ -6,10 +6,13 @@ const MESSAGE = {
 const LIKED_FAILED = "Couldn't load this post. It's still in your likes: check your connection and try again.";
 
 // Every Wikipedia and Commons page can be reached by its numeric id.
-const linkFor = (record) =>
-  record.kind === 'media'
+// Court cases get no link: one that is gone may have been withdrawn.
+const linkFor = (record) => {
+  if (record.kind === 'case') return null;
+  return record.kind === 'media'
     ? { href: `https://commons.wikimedia.org/?curid=${String(record.id).replace(/^commons:/, '')}`, label: 'Wikimedia Commons' }
     : { href: `https://en.wikipedia.org/?curid=${record.id}`, label: 'Wikipedia' };
+};
 
 /** Stands in for a saved (or liked) post whose full card isn't available (yet). Always offers a way to remove it. */
 export default function SavedStub({ record, state, onRemove, mode = 'saved' }) {
@@ -24,7 +27,7 @@ export default function SavedStub({ record, state, onRemove, mode = 'saved' }) {
           <button type="button" className="action on" onClick={() => onRemove(record.id)}>
             {liked ? '♥ Liked' : '★ Saved'}
           </button>
-          {state !== 'loading' && (
+          {state !== 'loading' && link && (
             <a className="action link" href={link.href} target="_blank" rel="noopener noreferrer">
               Open on {link.label} ↗
             </a>

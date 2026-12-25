@@ -4,8 +4,9 @@ export const BATCH = 10;
 export const OTD_SLOTS = 1; // "On this day" cards per batch
 export const MEDIA_SLOTS = 2; // one Commons image and one Commons video
 export const NEARBY_SLOTS = 1; // a place near the user, when location is on
+export const CASE_SLOTS = 4; // most court cases in one batch (the Crime & Law feed)
 
-export const PART_KEYS = ['random', 'related', 'interest', 'otd', 'nearby', 'images', 'videos'];
+export const PART_KEYS = ['random', 'related', 'interest', 'otd', 'nearby', 'cases', 'images', 'videos'];
 
 // Cards chosen because they resemble something the user liked get a head start.
 const RELATED_BONUS = 3;
@@ -54,7 +55,7 @@ export function leftovers(parts, page, exclude) {
  * With `keepOrder` the articles stay in the order given (nearest first).
  */
 export function buildBatch(parts, profile, exclude, { keepOrder = false } = {}) {
-  const { random = [], related = [], interest = [], otd = [], nearby = [], images = [], videos = [] } = parts;
+  const { random = [], related = [], interest = [], otd = [], nearby = [], cases = [], images = [], videos = [] } = parts;
 
   const taken = new Set(exclude);
   const take = (list, n) => {
@@ -71,6 +72,7 @@ export function buildBatch(parts, profile, exclude, { keepOrder = false } = {}) 
   const specials = [
     ...take(otd, OTD_SLOTS),
     ...take(nearby, NEARBY_SLOTS),
+    ...take(cases, CASE_SLOTS),
     ...take(images, 1),
     ...take(videos, 1),
   ];

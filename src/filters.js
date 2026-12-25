@@ -20,11 +20,14 @@ export const searchFilter = (query) => ({ type: 'search', query: cleanQuery(quer
 // below use every articletopic value Wikipedia documents; a test checks that nothing is missed.
 // `keywords` are Commons search terms, picked the same way, for the images and videos.
 // `otd: true` also mixes "On this day" cards into that category.
+// `searches` are Wikipedia searches, for a category that has no articletopic of its own.
+// `cases: true` also mixes in court cases (see cases.js).
 // `parent` puts a category in a second row under its parent's button instead of the main row.
 // A parent draws from its own topics and keywords plus all of its children's (see topicsOf),
 // so its "All ..." button covers the whole group. `allLabel` renames that button.
 export const CATEGORIES = [
   { id: 'history', label: 'History', otd: true, topics: ['history', 'military-and-warfare'], keywords: ['history', 'archaeology', 'medieval', 'ancient'] },
+  { id: 'crime', label: 'Crime & Law', cases: true, topics: [], searches: ['famous heist', 'landmark court case', 'art theft', 'historic fraud scandal', 'famous trial'], keywords: ['courthouse', 'courtroom'] },
 
   { id: 'science', label: 'Science', topics: ['stem'], keywords: [] },
   { id: 'physics', label: 'Physics', parent: 'science', topics: ['physics'], keywords: ['physics', 'laboratory', 'particle', 'optics'] },

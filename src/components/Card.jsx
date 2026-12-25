@@ -8,7 +8,32 @@ const SECTION_LABEL = {
   death: 'Died on this day',
 };
 
+const CASE_LABEL = {
+  charged: 'Allegation · not proven',
+  convicted: 'Conviction',
+  sentenced: 'Sentencing',
+  decision: 'Court decision',
+};
+
 const VIEW_DELAY_MS = 1200; // how long a card must be on screen to count as read
+
+const shortDate = (iso) => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+
+function CaseNote({ card }) {
+  return (
+    <p className="related">
+      {card.status === 'charged' && (
+        <>
+          <strong>These are allegations. Everyone charged is presumed innocent unless proven guilty.</strong>{' '}
+          {card.checked
+            ? `No dismissal found in available court records as of ${shortDate(card.checked)}.`
+            : 'Later developments have not been checked.'}{' '}
+        </>
+      )}
+      Published {shortDate(card.date)}.
+    </p>
+  );
+}
 
 function yearsAgoLabel(n) {
   if (!Number.isFinite(n) || n <= 0) return '';
@@ -166,8 +191,15 @@ function Card({
             {away && ` · ${away}`}
           </p>
         )}
+        {kind === 'case' && (
+          <p className="kicker">
+            {CASE_LABEL[card.status]} · {card.topic}
+          </p>
+        )}
         {kind === 'article' && away && <p className="kicker">{away}</p>}
         {kind !== 'otd' && <h2 className="card-title">{card.title}</h2>}
+
+        {kind === 'case' && <CaseNote card={card} />}
 
         <p className="card-extract">{card.extract}</p>
 
@@ -230,12 +262,14 @@ function Card({
               rel="noopener noreferrer"
               onClick={() => onOpen(card)}
             >
-              {kind === 'media' ? 'View on Commons ↗' : 'Read more ↗'}
+              {kind === 'media' ? 'View on Commons ↗' : kind === 'case' ? 'Read the source ↗' : 'Read more ↗'}
             </a>
           )}
         </div>
 
-        {kind === 'media' ? <Credit card={card} /> : <WikipediaCredit />}
+        {kind === 'media' && <Credit card={card} />}
+        {kind === 'case' && <p className="attribution">Source: {card.source}</p>}
+        {(kind === 'article' || kind === 'otd') && <WikipediaCredit />}
       </div>
     </article>
   );

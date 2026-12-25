@@ -26,10 +26,11 @@ import {
   fetchCommonsSearch,
   fetchCommonsVideos,
 } from './commons.js';
-import { BATCH, INTEREST_SHARE, MEDIA_SLOTS, NEARBY_SLOTS, OTD_SLOTS, emptyParts, interestQuota } from './batch.js';
+import { fetchCases } from './cases.js';
+import { BATCH, CASE_SLOTS, INTEREST_SHARE, MEDIA_SLOTS, NEARBY_SLOTS, OTD_SLOTS, emptyParts, interestQuota } from './batch.js';
 import { personalRatio, pickSeeds } from './profile.js';
 import { categoryById, keywordsOf, topicsOf } from './filters.js';
-import { pick, shuffle } from './random.js';
+import { pick, rand, shuffle } from './random.js';
 
 // Ask for more articles than slots: some get filtered out, and a larger pool
 // gives the media-first ranking something to choose from.
@@ -60,10 +61,16 @@ function collector() {
   return { errors, safe };
 }
 
+// Most categories draw on Wikipedia's topic labels. Crime & Law has none, so it searches instead.
+const categoryArticles = async (c, n) =>
+  c.searches ? (await searchPage(pick(c.searches), n, rand(80))).cards : fetchTopic(pick(topicsOf(c)), n);
+
 async function forYou({ profile, exclude, coords }) {
   const { errors, safe } = collector();
   const nearbyOn = Boolean(coords && profile.settings?.nearby);
-  const slots = BATCH - OTD_SLOTS - MEDIA_SLOTS - (nearbyOn ? NEARBY_SLOTS : 0);
+  // Court cases appear only for people who picked that topic.
+  const casesOn = Boolean(profile.settings?.interests?.ids.includes('crime'));
+  const slots = BATCH - OTD_SLOTS - MEDIA_SLOTS - (nearbyOn ? NEARBY_SLOTS : 0) - (casesOn ? 1 : 0);
 
   const ratio = personalRatio(profile);
   const seeds = ratio > 0 ? pickSeeds(profile, 3) : [];
@@ -83,31 +90,33 @@ async function forYou({ profile, exclude, coords }) {
     return undefined;
   };
 
-  const [random, related, interest, otd, images, videos, nearby] = await Promise.all([
+  const [random, related, interest, otd, images, videos, nearby, cases] = await Promise.all([
     safe(fetchRandom(slots - nPersonal + EXTRA)),
     Promise.all(seeds.map((title) => safe(fetchRelated(title, perSeed)))).then((lists) => lists.flat()),
-    Promise.all(drawn.map((c) => safe(fetchTopic(pick(topicsOf(c)), perTopic)))).then((lists) => lists.flat()),
+    Promise.all(drawn.map((c) => safe(categoryArticles(c, perTopic)))).then((lists) => lists.flat()),
     safe(fetchOnThisDay(4, exclude)),
     safe(fetchCommonsImages(1, topicFor(0))),
     safe(fetchCommonsVideos(1, topicFor(1))),
     nearbyOn ? safe(fetchNearbyPicked(coords, 3, exclude)) : [],
+    casesOn ? safe(fetchCases(1, exclude)) : [],
   ]);
-  return { parts: { random, related, interest, otd, images, videos, nearby }, errors };
+  return { parts: { random, related, interest, otd, images, videos, nearby, cases }, errors };
 }
 
 async function byCategory(filter, { exclude }) {
   const category = categoryById(filter.id);
   if (!category) throw new Error('Unknown category.');
   const { errors, safe } = collector();
-  const slots = BATCH - MEDIA_SLOTS - (category.otd ? OTD_SLOTS : 0);
+  const slots = BATCH - MEDIA_SLOTS - (category.otd ? OTD_SLOTS : 0) - (category.cases ? CASE_SLOTS : 0);
 
-  const [random, otd, images, videos] = await Promise.all([
-    safe(fetchTopic(pick(topicsOf(category)), slots + EXTRA)),
+  const [random, otd, images, videos, cases] = await Promise.all([
+    safe(categoryArticles(category, slots + EXTRA)),
     category.otd ? safe(fetchOnThisDay(4, exclude)) : [],
     safe(fetchCommonsImages(1, pick(keywordsOf(category)))),
     safe(fetchCommonsVideos(1, pick(keywordsOf(category)))),
+    category.cases ? safe(fetchCases(CASE_SLOTS, exclude)) : [],
   ]);
-  return { parts: { random, otd, images, videos }, errors };
+  return { parts: { random, otd, images, videos, cases }, errors };
 }
 
 async function byTag(filter, { cursor }) {
