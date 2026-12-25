@@ -46,9 +46,12 @@ export function normalizeProfile(stored) {
 export function toRecord(card, at = Date.now()) {
   const kind = card.kind ?? 'article';
   const record = { id: card.id, kind, title: storedTitle(card), at };
-  if (kind === 'otd') record.snapshot = card;
+  if (keepsCopy(kind)) record.snapshot = card;
   return record;
 }
+
+// "On this day" and news cards can't be fetched again one at a time, so a copy is kept.
+const keepsCopy = (kind) => kind === 'otd' || kind === 'news';
 
 // A court case's headline can name someone whose charges are later dropped, so it is never stored.
 const storedTitle = (card) => (card.kind === 'case' ? 'Court case' : card.title);
@@ -70,6 +73,7 @@ export function kindOfId(id) {
   if (s.startsWith('commons:')) return 'media';
   if (s.startsWith('otd:')) return 'otd';
   if (s.startsWith('case:')) return 'case';
+  if (s.startsWith('news:')) return 'news';
   return 'article';
 }
 
@@ -90,7 +94,7 @@ export function likedRecords(profile) {
         title: like.title ?? '',
         at: like.at ?? 0,
       };
-      if (kind === 'otd') record.snapshot = like.snapshot ?? savedById.get(key)?.snapshot;
+      if (keepsCopy(kind)) record.snapshot = like.snapshot ?? savedById.get(key)?.snapshot;
       return record;
     })
     .sort((a, b) => b.at - a.at);
@@ -125,7 +129,7 @@ export function toggleLike(profile, card) {
     seed: card.seedTitle === undefined ? card.title : card.seedTitle,
     at: Date.now(),
     kind,
-    ...(kind === 'otd' ? { snapshot: card } : {}),
+    ...(keepsCopy(kind) ? { snapshot: card } : {}),
   };
   return { ...profile, likes, weights: bump(profile.weights, card.categories, 2) };
 }

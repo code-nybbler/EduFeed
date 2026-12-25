@@ -1,4 +1,4 @@
-name: Update court cases
+name: Update court cases and news
 on:
   schedule:
     - cron: '17 9 * * *' # daily, 09:17 UTC
@@ -15,11 +15,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node scripts/build-news.mjs
       - run: node scripts/build-cases.mjs
+        if: always()
         env:
           COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
-      - run: |
+      - if: always()
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/cases.json
-          git diff --cached --quiet || (git commit -m "Update court cases" && git push)
+          git add public/*.json
+          git diff --cached --quiet || (git commit -m "Update court cases and news" && git push)

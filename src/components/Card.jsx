@@ -1,6 +1,7 @@
 import { memo, useEffect, useRef } from 'react';
 import CollectionPicker from './CollectionPicker.jsx';
 import { formatDistance } from '../format.js';
+import { SOURCES } from '../origins.js';
 
 const SECTION_LABEL = {
   event: 'On this day',
@@ -18,6 +19,8 @@ const CASE_LABEL = {
 const VIEW_DELAY_MS = 1200; // how long a card must be on screen to count as read
 
 const shortDate = (iso) => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+
+const sourceLabel = (card) => SOURCES.find((s) => s.id === card.feed)?.label ?? card.feed;
 
 function CaseNote({ card }) {
   return (
@@ -196,6 +199,11 @@ function Card({
             {CASE_LABEL[card.status]} · {card.topic}
           </p>
         )}
+        {kind === 'news' && (
+          <p className="kicker">
+            {sourceLabel(card)} · {shortDate(card.date)}
+          </p>
+        )}
         {kind === 'article' && away && <p className="kicker">{away}</p>}
         {kind !== 'otd' && <h2 className="card-title">{card.title}</h2>}
 
@@ -269,6 +277,7 @@ function Card({
 
         {kind === 'media' && <Credit card={card} />}
         {kind === 'case' && <p className="attribution">Source: {card.source}</p>}
+        {kind === 'news' && <p className="attribution">Source: {sourceLabel(card)}</p>}
         {(kind === 'article' || kind === 'otd') && <WikipediaCredit />}
       </div>
     </article>

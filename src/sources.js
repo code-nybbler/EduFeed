@@ -27,10 +27,11 @@ import {
   fetchCommonsVideos,
 } from './commons.js';
 import { fetchCases } from './cases.js';
+import { fetchNews } from './news.js';
 import { hiddenSources, sourceOf } from './origins.js';
-import { BATCH, CASE_SLOTS, INTEREST_SHARE, MEDIA_SLOTS, NEARBY_SLOTS, OTD_SLOTS, emptyParts, interestQuota } from './batch.js';
+import { BATCH, CASE_SLOTS, INTEREST_SHARE, MEDIA_SLOTS, NEWS_SLOTS, NEARBY_SLOTS, OTD_SLOTS, emptyParts, interestQuota } from './batch.js';
 import { personalRatio, pickSeeds } from './profile.js';
-import { categoryById, keywordsOf, topicsOf } from './filters.js';
+import { categoryById, childrenOf, keywordsOf, topicsOf } from './filters.js';
 import { pick, rand, shuffle } from './random.js';
 
 // Ask for more articles than slots: some get filtered out, and a larger pool
@@ -74,7 +75,7 @@ async function forYou({ profile, exclude, coords }) {
   const nearbyOn = Boolean(coords && profile.settings?.nearby);
   // Court cases appear only for people who picked that topic.
   const casesOn = casesOnly || Boolean(profile.settings?.interests?.ids.includes('crime'));
-  const slots = BATCH - OTD_SLOTS - MEDIA_SLOTS - (nearbyOn ? NEARBY_SLOTS : 0) - (casesOn ? 1 : 0);
+  const slots = BATCH - OTD_SLOTS - MEDIA_SLOTS - (nearbyOn ? NEARBY_SLOTS : 0) - (casesOn ? 1 : 0) - 1; // the last 1 is for agency news
 
   const ratio = personalRatio(profile);
   const seeds = ratio > 0 ? pickSeeds(profile, 3) : [];
@@ -94,7 +95,7 @@ async function forYou({ profile, exclude, coords }) {
     return undefined;
   };
 
-  const [random, related, interest, otd, images, videos, nearby, cases] = await Promise.all([
+  const [random, related, interest, otd, images, videos, nearby, cases, news] = await Promise.all([
     safe(fetchRandom(slots - nPersonal + EXTRA)),
     Promise.all(seeds.map((title) => safe(fetchRelated(title, perSeed)))).then((lists) => lists.flat()),
     Promise.all(drawn.map((c) => safe(categoryArticles(c, perTopic)))).then((lists) => lists.flat()),
@@ -103,8 +104,10 @@ async function forYou({ profile, exclude, coords }) {
     safe(fetchCommonsVideos(1, topicFor(1))),
     nearbyOn ? safe(fetchNearbyPicked(coords, 3, exclude)) : [],
     casesOn ? safe(fetchCases(casesOnly ? CASE_SLOTS : 1, exclude, hidden)) : [],
+    // More news when Wikipedia and Commons are both off, to help fill the batch.
+    safe(fetchNews(casesOnly ? NEWS_SLOTS : 1, { exclude, hidden, topics: interests.map((c) => c.id) })),
   ]);
-  return { parts: { random, related, interest, otd, images, videos, nearby, cases }, errors };
+  return { parts: { random, related, interest, otd, images, videos, nearby, cases, news }, errors };
 }
 
 async function byCategory(filter, { profile, exclude }) {
@@ -113,14 +116,22 @@ async function byCategory(filter, { profile, exclude }) {
   const { errors, safe } = collector();
   const slots = BATCH - MEDIA_SLOTS - (category.otd ? OTD_SLOTS : 0) - (category.cases ? CASE_SLOTS : 0);
 
-  const [random, otd, images, videos, cases] = await Promise.all([
+  const [random, otd, images, videos, cases, news] = await Promise.all([
     safe(categoryArticles(category, slots + EXTRA)),
     category.otd ? safe(fetchOnThisDay(4, exclude)) : [],
     safe(fetchCommonsImages(1, pick(keywordsOf(category)))),
     safe(fetchCommonsVideos(1, pick(keywordsOf(category)))),
     category.cases ? safe(fetchCases(CASE_SLOTS, exclude, hiddenSources(profile))) : [],
+    safe(
+      fetchNews(2, {
+        exclude,
+        hidden: hiddenSources(profile),
+        topics: [category.id, ...childrenOf(category.id).map((c) => c.id)],
+        strict: true,
+      })
+    ),
   ]);
-  return { parts: { random, otd, images, videos, cases }, errors };
+  return { parts: { random, otd, images, videos, cases, news }, errors };
 }
 
 async function byTag(filter, { cursor }) {

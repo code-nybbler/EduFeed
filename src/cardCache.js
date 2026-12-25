@@ -67,7 +67,7 @@ async function load(ids, fetcher) {
 
 /** Fetches whichever of these records aren't cached or already being fetched. */
 export async function hydrate(records) {
-  const todo = records.filter((r) => r.kind !== 'otd' && !cards.has(r.id) && !states.has(r.id));
+  const todo = records.filter((r) => r.kind !== 'otd' && r.kind !== 'news' && !cards.has(r.id) && !states.has(r.id));
   if (todo.length === 0) return;
   todo.forEach((r) => states.set(r.id, 'pending'));
   emit();

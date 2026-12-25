@@ -7,10 +7,14 @@ export const SOURCES = [
   { id: 'commons', label: 'Wikimedia Commons' },
   { id: 'doj', label: 'Justice Department' },
   { id: 'courtlistener', label: 'CourtListener' },
+  { id: 'nasa', label: 'NASA' },
+  { id: 'nih', label: 'NIH' },
+  { id: 'noaa', label: 'NOAA Ocean Service' },
 ];
 
 export function sourceOf(card) {
   if (card.kind === 'media') return 'commons';
+  if (card.kind === 'news') return card.feed;
   if (card.kind === 'case') return card.source?.startsWith('CourtListener') ? 'courtlistener' : 'doj';
   return 'wikipedia'; // articles and "On this day"
 }

@@ -20,7 +20,9 @@ export function useSavedCards(records, active) {
   }, []);
 
   const items = records.map((record) => {
-    if (record.kind === 'otd') return { record, card: record.snapshot ?? null, state: record.snapshot ? 'ready' : 'missing' };
+    // These kinds carry their own copy of the card (see toRecord in profile.js).
+    if (record.kind === 'otd' || record.kind === 'news')
+      return { record, card: record.snapshot ?? null, state: record.snapshot ? 'ready' : 'missing' };
     const card = getCard(record.id);
     if (card) return { record, card, state: 'ready' };
     const state = getState(record.id);
