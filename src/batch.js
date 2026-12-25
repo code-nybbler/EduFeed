@@ -1,11 +1,11 @@
-import { scoreCard } from './profile.js';
+import { personalRatio, scoreCard } from './profile.js';
 
 export const BATCH = 10;
 export const OTD_SLOTS = 1; // "On this day" cards per batch
 export const MEDIA_SLOTS = 2; // one Commons image and one Commons video
 export const NEARBY_SLOTS = 1; // a place near the user, when location is on
 
-export const PART_KEYS = ['random', 'related', 'otd', 'nearby', 'images', 'videos'];
+export const PART_KEYS = ['random', 'related', 'interest', 'otd', 'nearby', 'images', 'videos'];
 
 // Cards chosen because they resemble something the user liked get a head start.
 const RELATED_BONUS = 3;
@@ -13,6 +13,12 @@ const RELATED_BONUS = 3;
 // random jitter (up to 2), so a picture nearly always wins a tie, but a strong
 // interest match can still beat a plain article.
 export const IMAGE_BONUS = 4;
+
+// Share of the article slots given to the topics the person picked, before they have liked anything.
+export const INTEREST_SHARE = 0.6;
+
+/** How many of `slots` articles come from picked topics. Fades as likes and saves take over (`ratio`). */
+export const interestQuota = (slots, ratio) => Math.round(slots * INTEREST_SHARE * (1 - ratio));
 
 /** Spread `specials` evenly through `base` instead of clumping them together. */
 export function interleave(base, specials) {
@@ -42,13 +48,13 @@ export function leftovers(parts, page, exclude) {
 
 /**
  * Turns the raw results of every source into one batch of at most BATCH cards:
- * no repeats; articles ranked by media, then interest; and "On this day",
- * nearby and Commons media cards mixed in evenly.
+ * no repeats; articles ranked by media, then interest; a share reserved for the
+ * picked topics; and "On this day", nearby and Commons media cards mixed in evenly.
  *
  * With `keepOrder` the articles stay in the order given (nearest first).
  */
 export function buildBatch(parts, profile, exclude, { keepOrder = false } = {}) {
-  const { random = [], related = [], otd = [], nearby = [], images = [], videos = [] } = parts;
+  const { random = [], related = [], interest = [], otd = [], nearby = [], images = [], videos = [] } = parts;
 
   const taken = new Set(exclude);
   const take = (list, n) => {
@@ -69,15 +75,13 @@ export function buildBatch(parts, profile, exclude, { keepOrder = false } = {}) 
     ...take(videos, 1),
   ];
 
+  const room = BATCH - specials.length;
+  const picked = take(interest, Infinity);
   const relatedIds = new Set(related.map((c) => c.id));
   const candidates = take([...related, ...random], Infinity);
-  const room = BATCH - specials.length;
 
-  let articles;
-  if (keepOrder) {
-    articles = candidates.slice(0, room);
-  } else {
-    articles = candidates
+  const rank = (list) =>
+    list
       .map((card) => ({
         card,
         key:
@@ -87,8 +91,19 @@ export function buildBatch(parts, profile, exclude, { keepOrder = false } = {}) 
           Math.random() * 2, // a little noise so it never feels rigid
       }))
       .sort((a, b) => b.key - a.key)
-      .slice(0, room)
       .map((x) => x.card);
+
+  let articles;
+  if (keepOrder) {
+    articles = candidates.slice(0, room);
+  } else {
+    const rankedPicked = rank(picked);
+    const quota = interestQuota(room, personalRatio(profile));
+    const fromPicked = rankedPicked.slice(0, quota);
+    const others = rank(candidates).slice(0, room - fromPicked.length);
+    // If the other sources came up short, more from the picked topics fills the space.
+    const spare = rankedPicked.slice(fromPicked.length, room - others.length);
+    articles = interleave([...others, ...spare], fromPicked);
   }
 
   // Not enough articles to fill the batch (a small tag, say)? Top up with more media.

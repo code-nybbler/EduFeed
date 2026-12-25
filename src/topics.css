@@ -1,0 +1,59 @@
+/* Topic choice: the sign-up screen and the Profile page. Colours come from styles.css. */
+.topics-note {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.topic-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+}
+
+.topic-group legend {
+  margin-bottom: 6px;
+  padding: 0;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.onboarding {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--bg);
+  outline: none;
+}
+
+.onboarding-panel {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px 0;
+}
+
+.onboarding-actions {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+
+.onboarding-actions .action:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

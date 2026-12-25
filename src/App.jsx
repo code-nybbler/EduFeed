@@ -4,6 +4,8 @@ import CategoryBar from './components/CategoryBar.jsx';
 import AccountMenu from './components/AccountMenu.jsx';
 import CollectionBar from './components/CollectionBar.jsx';
 import Feed from './components/Feed.jsx';
+import Onboarding from './components/Onboarding.jsx';
+import ProfilePage from './components/ProfilePage.jsx';
 import SavedStub from './components/SavedStub.jsx';
 import SearchBar from './components/SearchBar.jsx';
 import ShowMore from './components/ShowMore.jsx';
@@ -25,6 +27,7 @@ import {
   recordOpen,
   removeFromCollection,
   renameCollection,
+  setInterests,
   setSetting,
   toggleLike,
   toggleSave,
@@ -43,11 +46,28 @@ export default function App({ syncAdapter, syncDebounceMs } = {}) {
   const [likedLimit, setLikedLimit] = useState(PAGE_SIZE);
   // Posts unliked during this visit to the Liked tab stay listed (unliked) so a slip can be undone.
   const [lingering, setLingering] = useState({});
+  const [onboarding, setOnboarding] = useState(false);
   const geo = useGeolocation();
   const cloud = useSync(profile, setProfile, { adapter: syncAdapter, debounceMs: syncDebounceMs });
   const viewed = useRef(new Set()); // cards already counted toward today's streak this session
 
   useEffect(() => persistProfile(profile), [profile]);
+
+  // First sign-in: ask for topics. This waits until the account's copy has been loaded, so someone
+  // who already chose on another device isn't asked again. Once open it stays open through later syncs.
+  const signedIn = Boolean(cloud.account && !cloud.account.isAnonymous);
+  const chosen = Boolean(profile.settings.interests);
+  const ready = signedIn && !cloud.busy && cloud.status.state === 'synced';
+  useEffect(() => {
+    if (!signedIn || chosen) setOnboarding(false);
+    else if (ready) setOnboarding(true);
+  }, [signedIn, chosen, ready]);
+
+  const finishOnboarding = useCallback((ids) => {
+    setProfile((p) => setInterests(p, ids));
+    setOnboarding(false);
+    window.scrollTo({ top: 0 });
+  }, []);
 
   // If the user opted in to nearby posts and already granted permission, pick location up again
   // quietly. This never shows a permission prompt.
@@ -182,6 +202,9 @@ export default function App({ syncAdapter, syncDebounceMs } = {}) {
   };
 
   const tailored = Math.round(personalRatio(profile) * 100);
+  const interestIds = profile.settings.interests?.ids ?? [];
+  // New topic choices start a fresh For you feed; other feeds are unaffected.
+  const feedKey = filter.type === 'all' ? `all:${profile.settings.interests?.at ?? 0}` : filterKey(filter);
 
   return (
     <div className="app">
@@ -222,6 +245,17 @@ export default function App({ syncAdapter, syncDebounceMs } = {}) {
             >
               Liked ({Object.keys(profile.likes).length})
             </button>
+            <button
+              type="button"
+              className={`tab${view === 'profile' ? ' active' : ''}`}
+              aria-current={view === 'profile' ? 'page' : undefined}
+              onClick={() => {
+                setView('profile');
+                window.scrollTo({ top: 0 });
+              }}
+            >
+              Profile
+            </button>
           </nav>
           {cloud.canSignIn && cloud.account !== undefined && (
             <AccountMenu
@@ -258,9 +292,11 @@ export default function App({ syncAdapter, syncDebounceMs } = {}) {
         <div hidden={view !== 'feed'}>
           {filter.type === 'all' && (
             <p className="tailoring">
-              {tailored === 0
-                ? 'Like or save things you enjoy and your feed will start to follow your curiosity.'
-                : `About ${tailored}% of each batch is now chosen from what you've liked.`}
+              {tailored > 0
+                ? `About ${tailored}% of each batch is now chosen from what you've liked.`
+                : interestIds.length > 0
+                  ? 'Your feed is starting from the topics you picked. Like or save things to tailor it further.'
+                  : 'Like or save things you enjoy and your feed will start to follow your curiosity.'}
             </p>
           )}
 
@@ -301,7 +337,7 @@ export default function App({ syncAdapter, syncDebounceMs } = {}) {
           )}
 
           <Feed
-            key={filterKey(filter)}
+            key={feedKey}
             filter={filter}
             profile={profile}
             setProfile={setProfile}
@@ -310,6 +346,14 @@ export default function App({ syncAdapter, syncDebounceMs } = {}) {
             actions={actions}
           />
         </div>
+
+        {view === 'profile' && (
+          <ProfilePage
+            account={cloud.account}
+            selected={interestIds}
+            onChange={(ids) => setProfile((p) => setInterests(p, ids))}
+          />
+        )}
 
         {view === 'saved' && (
           <>
@@ -393,6 +437,8 @@ export default function App({ syncAdapter, syncDebounceMs } = {}) {
           </>
         )}
       </main>
+
+      {onboarding && <Onboarding onDone={finishOnboarding} />}
     </div>
   );
 }

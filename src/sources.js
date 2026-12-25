@@ -1,7 +1,8 @@
 // Fetches the raw material for one batch of the feed. What to fetch depends on
 // the active filter (see filters.js):
-//   all       random articles + articles like the user's likes + On this day
-//             + a Commons image and video (+ a nearby place, if the user opted in)
+//   all       random articles + articles like the user's likes + articles on the
+//             topics they picked + On this day + a Commons image and video
+//             (+ a nearby place, if the user opted in)
 //   category  articles on one topic + Commons media for that topic
 //   tag       everything carrying one tag, paged from the start (sequential)
 //   search    Wikipedia articles and Commons media matching what was typed, best match first (sequential)
@@ -25,14 +26,15 @@ import {
   fetchCommonsSearch,
   fetchCommonsVideos,
 } from './commons.js';
-import { BATCH, MEDIA_SLOTS, NEARBY_SLOTS, OTD_SLOTS, emptyParts } from './batch.js';
+import { BATCH, INTEREST_SHARE, MEDIA_SLOTS, NEARBY_SLOTS, OTD_SLOTS, emptyParts, interestQuota } from './batch.js';
 import { personalRatio, pickSeeds } from './profile.js';
 import { categoryById, keywordsOf, topicsOf } from './filters.js';
-import { pick } from './random.js';
+import { pick, shuffle } from './random.js';
 
 // Ask for more articles than slots: some get filtered out, and a larger pool
 // gives the media-first ranking something to choose from.
 const EXTRA = 8;
+const TOPICS_PER_BATCH = 3; // how many of the picked topics one batch draws from
 
 /** Sequential feeds keep a cursor per source: a number (next offset) or null (exhausted). */
 export function initialCursor(filter) {
@@ -68,18 +70,29 @@ async function forYou({ profile, exclude, coords }) {
   const nPersonal = seeds.length ? Math.round(slots * ratio) : 0;
   const perSeed = seeds.length ? Math.ceil(nPersonal / seeds.length) + 3 : 0;
 
-  // With some probability, fetch media about a topic the user liked instead of a featured one.
-  const topicFor = (i) => (seeds.length && Math.random() < ratio ? seeds[i % seeds.length] : undefined);
+  // The topics picked at sign-up or on the Profile page. Unknown ids (a removed category) are ignored.
+  const interests = (profile.settings?.interests?.ids ?? []).map(categoryById).filter(Boolean);
+  const quota = interests.length ? interestQuota(slots, ratio) : 0;
+  const drawn = quota > 0 ? shuffle(interests).slice(0, TOPICS_PER_BATCH) : [];
+  const perTopic = drawn.length ? Math.ceil(quota / drawn.length) + 3 : 0;
 
-  const [random, related, otd, images, videos, nearby] = await Promise.all([
+  // Media is sometimes about a topic the user liked or picked instead of a featured one.
+  const topicFor = (i) => {
+    if (seeds.length && Math.random() < ratio) return seeds[i % seeds.length];
+    if (interests.length && Math.random() < INTEREST_SHARE) return pick(keywordsOf(pick(interests)));
+    return undefined;
+  };
+
+  const [random, related, interest, otd, images, videos, nearby] = await Promise.all([
     safe(fetchRandom(slots - nPersonal + EXTRA)),
     Promise.all(seeds.map((title) => safe(fetchRelated(title, perSeed)))).then((lists) => lists.flat()),
+    Promise.all(drawn.map((c) => safe(fetchTopic(pick(topicsOf(c)), perTopic)))).then((lists) => lists.flat()),
     safe(fetchOnThisDay(4, exclude)),
     safe(fetchCommonsImages(1, topicFor(0))),
     safe(fetchCommonsVideos(1, topicFor(1))),
     nearbyOn ? safe(fetchNearbyPicked(coords, 3, exclude)) : [],
   ]);
-  return { parts: { random, related, otd, images, videos, nearby }, errors };
+  return { parts: { random, related, interest, otd, images, videos, nearby }, errors };
 }
 
 async function byCategory(filter, { exclude }) {

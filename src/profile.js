@@ -17,7 +17,9 @@ export const emptyProfile = () => ({
   seen: [], // ids already shown, so the main feed never repeats
   weights: {}, // category -> interest score
   streak: emptyStreak(),
-  settings: { nearby: false }, // mix places near the user into the main feed
+  // nearby: mix places near the user into the main feed.
+  // interests: { ids: [category ids from filters.js], at } once the person has chosen (or skipped); absent before.
+  settings: { nearby: false },
 });
 
 /** Fill in anything a profile saved by an older version of the app doesn't have. */
@@ -248,6 +250,11 @@ export function setSetting(profile, key, value) {
   return { ...profile, settings: { ...profile.settings, [key]: value } };
 }
 
+/** Records the topics the person picked. An empty list means they skipped or cleared them. */
+export function setInterests(profile, ids, now = Date.now()) {
+  return setSetting(profile, 'interests', { ids: [...new Set(ids)], at: now });
+}
+
 // ---------- ranking inputs ----------
 
 /** How much of each batch should come from "more like what you liked". */
@@ -287,7 +294,8 @@ export function isEmptyProfile(p) {
     Object.keys(p.collections).length === 0 &&
     Object.keys(p.weights).length === 0 &&
     p.streak.best === 0 &&
-    p.streak.todayCount === 0
+    p.streak.todayCount === 0 &&
+    !p.settings.interests
   );
 }
 
@@ -308,11 +316,18 @@ function mergeStreaks(a, b) {
   };
 }
 
+// Topic choices are replaced, not unioned, so that un-picking a topic sticks: the newer choice wins.
+function mergeSettings(a, b) {
+  const merged = { ...b, ...a };
+  if ((b.interests?.at ?? 0) > (a.interests?.at ?? 0)) merged.interests = b.interests;
+  return merged;
+}
+
 /**
  * Combines two copies of a profile without losing anything either has: likes, saves and
  * collections are unioned, interest weights take the larger value, and the streak with
  * the more recent day wins. `a` is this device's copy and wins small ties (a collection's
- * name, a setting).
+ * name, a setting). Chosen topics are the exception: the most recent choice wins.
  *
  * This is a union, so it cannot tell "deleted on one device" from "never had it": something
  * unsaved or unliked on one device comes back if the other device still has it. That is the
@@ -370,6 +385,6 @@ export function mergeProfiles(a, b) {
     weights,
     seen: unique([...b.seen, ...a.seen]).slice(-MAX_SEEN),
     streak: mergeStreaks(a.streak, b.streak),
-    settings: { ...b.settings, ...a.settings },
+    settings: mergeSettings(a.settings, b.settings),
   };
 }
