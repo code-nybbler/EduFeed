@@ -1,6 +1,6 @@
 # EduFeed
 
-An endless, social-media-style feed of interesting articles, photos and videos that gradually adapts to what you like. Built with React and Vite. React is the only runtime dependency.
+An endless, social-media-style feed of interesting articles, photos and videos that gradually adapts to what you like. Built with React and Vite. React is the only runtime dependency, so far.
 
 ## Run it
 
