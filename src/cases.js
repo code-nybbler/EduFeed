@@ -3,6 +3,7 @@
 // old allegations don't stay up.
 
 import { shuffle } from './random.js';
+import { sourceOf } from './origins.js';
 
 const STALE_MS = 3 * 86400000;
 
@@ -22,8 +23,9 @@ export async function loadCases() {
 }
 
 /** Up to `n` cases not in `exclude`, picked at random. */
-export async function fetchCases(n, exclude = new Set()) {
-  return shuffle((await loadCases()).filter((c) => !exclude.has(c.id))).slice(0, n);
+export async function fetchCases(n, exclude = new Set(), hidden = []) {
+  const open = (await loadCases()).filter((c) => !exclude.has(c.id) && !hidden.includes(sourceOf(c)));
+  return shuffle(open).slice(0, n);
 }
 
 /** Saved and liked cases are always re-read, so they show the latest status or disappear. */

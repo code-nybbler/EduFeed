@@ -27,6 +27,7 @@ import {
   fetchCommonsVideos,
 } from './commons.js';
 import { fetchCases } from './cases.js';
+import { hiddenSources, sourceOf } from './origins.js';
 import { BATCH, CASE_SLOTS, INTEREST_SHARE, MEDIA_SLOTS, NEARBY_SLOTS, OTD_SLOTS, emptyParts, interestQuota } from './batch.js';
 import { personalRatio, pickSeeds } from './profile.js';
 import { categoryById, keywordsOf, topicsOf } from './filters.js';
@@ -67,9 +68,12 @@ const categoryArticles = async (c, n) =>
 
 async function forYou({ profile, exclude, coords }) {
   const { errors, safe } = collector();
+  const hidden = hiddenSources(profile);
+  // With only court sources left on, show as many cases as a batch allows.
+  const casesOnly = hidden.includes('wikipedia') && hidden.includes('commons');
   const nearbyOn = Boolean(coords && profile.settings?.nearby);
   // Court cases appear only for people who picked that topic.
-  const casesOn = Boolean(profile.settings?.interests?.ids.includes('crime'));
+  const casesOn = casesOnly || Boolean(profile.settings?.interests?.ids.includes('crime'));
   const slots = BATCH - OTD_SLOTS - MEDIA_SLOTS - (nearbyOn ? NEARBY_SLOTS : 0) - (casesOn ? 1 : 0);
 
   const ratio = personalRatio(profile);
@@ -98,12 +102,12 @@ async function forYou({ profile, exclude, coords }) {
     safe(fetchCommonsImages(1, topicFor(0))),
     safe(fetchCommonsVideos(1, topicFor(1))),
     nearbyOn ? safe(fetchNearbyPicked(coords, 3, exclude)) : [],
-    casesOn ? safe(fetchCases(1, exclude)) : [],
+    casesOn ? safe(fetchCases(casesOnly ? CASE_SLOTS : 1, exclude, hidden)) : [],
   ]);
   return { parts: { random, related, interest, otd, images, videos, nearby, cases }, errors };
 }
 
-async function byCategory(filter, { exclude }) {
+async function byCategory(filter, { profile, exclude }) {
   const category = categoryById(filter.id);
   if (!category) throw new Error('Unknown category.');
   const { errors, safe } = collector();
@@ -114,7 +118,7 @@ async function byCategory(filter, { exclude }) {
     category.otd ? safe(fetchOnThisDay(4, exclude)) : [],
     safe(fetchCommonsImages(1, pick(keywordsOf(category)))),
     safe(fetchCommonsVideos(1, pick(keywordsOf(category)))),
-    category.cases ? safe(fetchCases(CASE_SLOTS, exclude)) : [],
+    category.cases ? safe(fetchCases(CASE_SLOTS, exclude, hiddenSources(profile))) : [],
   ]);
   return { parts: { random, otd, images, videos, cases }, errors };
 }
@@ -173,5 +177,13 @@ export async function fetchParts(filter, ctx) {
           : filter.type === 'nearby'
             ? await nearby(ctx)
             : await forYou(ctx);
-  return { parts: { ...emptyParts(), ...result.parts }, errors: result.errors };
+  // Cards from sources the person switched off are dropped here, for every kind of feed.
+  const hidden = hiddenSources(ctx.profile);
+  const parts = Object.fromEntries(
+    Object.entries({ ...emptyParts(), ...result.parts }).map(([key, cards]) => [
+      key,
+      cards.filter((c) => !hidden.includes(sourceOf(c))),
+    ])
+  );
+  return { parts, errors: result.errors };
 }

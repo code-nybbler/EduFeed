@@ -9,6 +9,8 @@ import ProfilePage from './components/ProfilePage.jsx';
 import SavedStub from './components/SavedStub.jsx';
 import SearchBar from './components/SearchBar.jsx';
 import ShowMore from './components/ShowMore.jsx';
+import SourceToggles from './components/SourceToggles.jsx';
+import { hiddenSources } from './origins.js';
 import StreakBadge from './components/StreakBadge.jsx';
 import SyncStatus from './components/SyncStatus.jsx';
 import { remember } from './cardCache.js';
@@ -203,8 +205,10 @@ export default function App({ syncAdapter, syncDebounceMs } = {}) {
 
   const tailored = Math.round(personalRatio(profile) * 100);
   const interestIds = profile.settings.interests?.ids ?? [];
-  // New topic choices start a fresh For you feed; other feeds are unaffected.
-  const feedKey = filter.type === 'all' ? `all:${profile.settings.interests?.at ?? 0}` : filterKey(filter);
+  const hidden = hiddenSources(profile);
+  // New topic choices start a fresh For you feed; changing sources starts any feed afresh.
+  const topicsKey = filter.type === 'all' ? (profile.settings.interests?.at ?? 0) : '';
+  const feedKey = `${filterKey(filter)}:${topicsKey}:${[...hidden].sort().join(',')}`;
 
   return (
     <div className="app">
@@ -334,6 +338,12 @@ export default function App({ syncAdapter, syncDebounceMs } = {}) {
                 Also mix nearby places into For you
               </label>
             </div>
+          )}
+
+          <SourceToggles hidden={hidden} onChange={(next) => setProfile((p) => setSetting(p, 'hiddenSources', next))} />
+
+          {hidden.length > 0 && (
+            <p className="tailoring">Some sources are off. If little shows up, turn more back on.</p>
           )}
 
           <Feed
