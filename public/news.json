@@ -1,6 +1,69 @@
 {
- "generated": "2026-12-25T21:03:27.726Z",
+ "generated": "2026-12-26T15:45:40.181Z",
  "items": [
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "extract": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "date": "2026-12-26T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+   "extract": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "date": "2026-12-25T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "feed": "nasa",
+   "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "extract": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "image": null,
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "date": "2026-12-24T10:00:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "extract": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "date": "2026-12-24T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "feed": "nasa",
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "extract": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams.…",
+   "image": null,
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "date": "2026-12-23T22:42:08.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "feed": "nasa",
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "extract": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "date": "2026-12-23T17:00:09.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "feed": "nasa",
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "extract": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "date": "2026-12-23T16:02:41.000Z"
+  },
   {
    "id": "news:https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
    "feed": "nasa",
@@ -9,6 +72,60 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
    "url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
    "date": "2026-12-23T15:55:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "feed": "nasa",
+   "title": "Christmas in Low Earth Orbit",
+   "extract": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "date": "2026-12-23T15:53:02.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "extract": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "date": "2026-12-23T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "feed": "nasa",
+   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "extract": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "date": "2026-12-22T22:28:49.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "feed": "nasa",
+   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "extract": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "date": "2026-12-22T21:57:06.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "feed": "nasa",
+   "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "extract": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "date": "2026-12-22T20:29:55.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "feed": "nasa",
+   "title": "Space Out in the Large Magellanic Cloud",
+   "extract": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "date": "2026-12-22T15:57:10.000Z"
   },
   {
    "id": "news:https://www.nasa.gov/image-detail/lmc-bar/",
@@ -20,6 +137,60 @@
    "date": "2026-12-22T15:57:00.000Z"
   },
   {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+   "extract": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "date": "2026-12-22T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "feed": "nasa",
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "extract": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning.…",
+   "image": null,
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "date": "2026-12-21T23:43:48.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "feed": "nasa",
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "extract": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "date": "2026-12-21T22:06:50.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "feed": "nasa",
+   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "extract": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch,…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "date": "2026-12-21T21:27:20.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "feed": "nasa",
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "extract": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "date": "2026-12-21T21:05:16.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "feed": "nasa",
+   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "extract": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+   "image": null,
+   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "date": "2026-12-21T20:28:21.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
    "feed": "nasa",
    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
@@ -27,6 +198,105 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
    "url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
    "date": "2026-12-21T19:57:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "feed": "nasa",
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "extract": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "date": "2026-12-21T19:56:24.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "feed": "nasa",
+   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "extract": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "date": "2026-12-21T16:36:57.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "feed": "nasa",
+   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "extract": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+   "image": null,
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "date": "2026-12-21T15:00:28.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "extract": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "date": "2026-12-21T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+   "extract": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+   "date": "2026-12-20T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "extract": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "date": "2026-12-19T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "feed": "nasa",
+   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "extract": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft,…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "date": "2026-12-19T03:21:02.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "feed": "nasa",
+   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+   "extract": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "date": "2026-12-18T23:22:21.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "feed": "nasa",
+   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+   "extract": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "date": "2026-12-18T20:21:49.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "feed": "nasa",
+   "title": "NASA Takes Quantum Communications to Skies",
+   "extract": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward…",
+   "image": null,
+   "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "date": "2026-12-18T19:22:10.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/space-station-festivities/",
+   "feed": "nasa",
+   "title": "Space Station Festivities",
+   "extract": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "date": "2026-12-18T17:10:13.000Z"
   },
   {
    "id": "news:https://www.nasa.gov/image-detail/iss075e0311075/",
@@ -38,6 +308,186 @@
    "date": "2026-12-18T17:10:00.000Z"
   },
   {
+   "id": "news:https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "feed": "nasa",
+   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+   "extract": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the…",
+   "image": null,
+   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "date": "2026-12-18T16:56:28.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+   "feed": "nasa",
+   "title": "EIC: Earth Science Technology Office",
+   "extract": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore…",
+   "image": null,
+   "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+   "date": "2026-12-18T16:00:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+   "feed": "nasa",
+   "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+   "extract": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+   "date": "2026-12-18T15:42:24.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+   "feed": "nasa",
+   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+   "extract": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+   "date": "2026-12-18T15:27:54.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+   "feed": "nasa",
+   "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+   "extract": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+   "date": "2026-12-18T15:26:35.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "feed": "nasa",
+   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+   "extract": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "date": "2026-12-18T15:23:15.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "feed": "nasa",
+   "title": "LEAP: Legged Exploration Across the Plume",
+   "extract": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "date": "2026-12-18T15:22:51.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "feed": "nasa",
+   "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "extract": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "date": "2026-12-18T15:22:33.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+   "feed": "nasa",
+   "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+   "extract": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+   "date": "2026-12-18T15:22:12.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+   "feed": "nasa",
+   "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+   "extract": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+   "date": "2026-12-18T15:21:17.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+   "feed": "nasa",
+   "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+   "extract": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+   "date": "2026-12-18T15:20:37.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+   "feed": "nasa",
+   "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+   "extract": "Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to…",
+   "image": null,
+   "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+   "date": "2026-12-18T15:19:55.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
+   "feed": "nasa",
+   "title": "Exploring Venus with Electrolysis (EVE)",
+   "extract": "Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid oxide electrolysis (SOE) to replenish buoyant gases in a Venus balloon as they leak from pinholes in the balloon envelope, and reversal of that process to provide…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
+   "date": "2026-12-18T15:17:31.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/",
+   "feed": "nasa",
+   "title": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI)",
+   "extract": "Kenneth CarpenterNASA Goddard Space Flight Center The Artemis-enabled Stellar Imager (AeSI) represents a transformative opportunity to advance astrophysical imaging through the unique advantages of a lunar-based UV/optical interferometer. Building on the findings of our NIAC Phase I study, this proposal seeks to…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/",
+   "date": "2026-12-18T15:16:46.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "feed": "nasa",
+   "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+   "extract": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these…",
+   "image": null,
+   "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "date": "2026-12-18T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "feed": "nasa",
+   "title": "Perseverance Update: The Martian Graffiti Artist",
+   "extract": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater…",
+   "image": null,
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "date": "2026-12-18T06:12:30.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+   "extract": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+   "date": "2026-12-18T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "feed": "nasa",
+   "title": "A Gold View of the Blue Planet",
+   "extract": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "date": "2026-12-18T05:01:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "feed": "nasa",
+   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+   "extract": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost,…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "date": "2026-12-17T23:11:51.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "feed": "nasa",
+   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+   "extract": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been…",
+   "image": null,
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "date": "2026-12-17T22:05:52.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
    "feed": "nasa",
    "title": "Northern Coalsack Nebula",
@@ -45,6 +495,15 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
    "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
    "date": "2026-12-17T17:15:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "feed": "nasa",
+   "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+   "extract": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar…",
+   "image": null,
+   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "date": "2026-12-17T16:52:46.000Z"
   },
   {
    "id": "news:https://www.nasa.gov/image-detail/earth-from-distance-ega/",
@@ -56,6 +515,15 @@
    "date": "2026-12-16T16:56:00.000Z"
   },
   {
+   "id": "news:https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "feed": "nasa",
+   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+   "extract": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "date": "2026-12-15T18:21:41.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/afs-8-101-1333/",
    "feed": "nasa",
    "title": "Great Egret at NASA Kennedy",
@@ -63,6 +531,15 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
    "url": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
    "date": "2026-12-15T16:33:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "feed": "nasa",
+   "title": "NASA Invites Media to Boeing’s Starliner Launch",
+   "extract": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "date": "2026-12-14T21:57:22.000Z"
   },
   {
    "id": "news:https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
@@ -83,6 +560,15 @@
    "date": "2026-12-11T15:18:00.000Z"
   },
   {
+   "id": "news:https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "feed": "nasa",
+   "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+   "extract": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "date": "2026-12-10T16:30:00.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
    "feed": "nasa",
    "title": "Replica Spacesuit at Embassy of Italy",
@@ -90,6 +576,15 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
    "url": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
    "date": "2026-12-10T16:13:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "feed": "nasa",
+   "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+   "extract": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "date": "2026-12-09T19:47:42.000Z"
   },
   {
    "id": "news:https://www.nasa.gov/image-detail/iss075e0292191/",
@@ -110,6 +605,15 @@
    "date": "2026-12-09T17:10:00.000Z"
   },
   {
+   "id": "news:https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "feed": "nasa",
+   "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+   "extract": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "date": "2026-12-08T22:09:10.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
    "feed": "nasa",
    "title": "NASA's Roman Space Telescope First Images Revealed",
@@ -128,6 +632,42 @@
    "date": "2026-12-04T17:21:00.000Z"
   },
   {
+   "id": "news:https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "feed": "nasa",
+   "title": "Artemis III Crew Inspects Orion",
+   "extract": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "date": "2026-12-04T17:19:39.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+   "feed": "nasa",
+   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+   "extract": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can…",
+   "image": null,
+   "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+   "date": "2026-12-04T15:01:22.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/aeronautics/first-portion-nasa-hybrid-jet-engine-project/",
+   "feed": "nasa",
+   "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+   "extract": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five…",
+   "image": null,
+   "url": "https://www.nasa.gov/aeronautics/first-portion-nasa-hybrid-jet-engine-project/",
+   "date": "2026-12-03T18:00:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+   "feed": "nasa",
+   "title": "I Am Artemis: Patricia Ortiz",
+   "extract": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+   "date": "2026-12-03T17:00:00.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
    "feed": "nasa",
    "title": "Astronaut Installs IROSA",
@@ -135,6 +675,33 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
    "url": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
    "date": "2026-12-03T15:41:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+   "feed": "nasa",
+   "title": "Astronaut Installs IROSA",
+   "extract": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+   "date": "2026-12-03T15:40:36.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+   "feed": "nasa",
+   "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+   "extract": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+   "date": "2026-12-02T20:22:56.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/approach-above-africa/",
+   "feed": "nasa",
+   "title": "Approach Above Africa",
+   "extract": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/approach-above-africa/",
+   "date": "2026-12-02T18:18:09.000Z"
   },
   {
    "id": "news:https://www.nasa.gov/image-detail/iss075e0279522/",
@@ -164,6 +731,24 @@
    "date": "2026-11-30T16:17:00.000Z"
   },
   {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+   "feed": "nasa",
+   "title": "Alpenglow Bathes Himalayas in Gold",
+   "extract": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+   "date": "2026-11-30T05:01:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "feed": "nasa",
+   "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+   "extract": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "date": "2026-11-29T20:17:39.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/afs-8-101-1328/",
    "feed": "nasa",
    "title": "Artemis III Astronaut Andre Douglas Visits VAB",
@@ -173,6 +758,33 @@
    "date": "2026-11-27T15:02:00.000Z"
   },
   {
+   "id": "news:https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
+   "feed": "nasa",
+   "title": "Artemis III Astronaut Andre Douglas Visits VAB",
+   "extract": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
+   "date": "2026-11-27T15:01:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+   "feed": "nasa",
+   "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
+   "extract": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life…",
+   "image": null,
+   "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+   "date": "2026-11-27T14:22:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
+   "feed": "nasa",
+   "title": "NASA Eyes Crop Candidates for Future Menus",
+   "extract": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving. Recent testing…",
+   "image": null,
+   "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
+   "date": "2026-11-25T17:53:42.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/iss075e0274930/",
    "feed": "nasa",
    "title": "Eye of the Sahara",
@@ -180,6 +792,15 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0274930orig.jpg",
    "url": "https://www.nasa.gov/image-detail/iss075e0274930/",
    "date": "2026-11-25T16:22:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+   "feed": "nasa",
+   "title": "NASA’s Northrop Grumman CRS-25 Mission Overview",
+   "extract": "NASA’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25, will deliver about 11,000 pounds of science and supplies to the International Space Station. The mission will be the third flight of the company’s Cygnus XL, the larger, more cargo-capable version of the company’s solar-powered…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+   "date": "2026-11-24T19:09:16.000Z"
   },
   {
    "id": "news:https://www.nasa.gov/image-detail/cas-a-webb-miri/",
@@ -200,6 +821,33 @@
    "date": "2026-11-23T17:29:00.000Z"
   },
   {
+   "id": "news:https://www.nasa.gov/image-article/studying-cancer-cells-in-microgravity/",
+   "feed": "nasa",
+   "title": "Studying Cancer Cells in Microgravity",
+   "extract": "This Nov. 19, 2026, image shows gastric microtumors grown within an Encapsulates biochip. The Encapsulate-1 investigation studies patient-derived tumor samples aboard the International Space Station to better understand how cancer cells move and interact in microgravity. The results could help researchers develop…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/studying-cancer-cells-in-microgravity/",
+   "date": "2026-11-23T17:28:37.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+   "feed": "nasa",
+   "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
+   "extract": "NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon, a major step toward establishing a sustained human presence on the lunar surface. Lunar Reactor-1 (LR-1) will be a small fission power system that will generate 20 kilowatts of electricity,…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+   "date": "2026-11-23T17:23:50.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/",
+   "feed": "nasa",
+   "title": "New NASA Seed Funding Primes Small Businesses for Innovation",
+   "extract": "Awards to small businesses around the country are addressing some of NASA’s most crucial technology needs for exploration of the Moon and Mars while fueling the U.S. space economy. NASA’s Small Business Innovation Research/Small Business Technology Transfer (SBIR/STTR) program recently selected 302 innovative projects,…",
+   "image": null,
+   "url": "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/",
+   "date": "2026-11-20T20:46:14.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/pia26804/",
    "feed": "nasa",
    "title": "NASA's Curiosity Mars Rover Collects Samples",
@@ -207,6 +855,15 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/11/pia26804.jpg",
    "url": "https://www.nasa.gov/image-detail/pia26804/",
    "date": "2026-11-20T15:54:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
+   "feed": "nasa",
+   "title": "The Stormy Southwest Pacific",
+   "extract": "Tropical Cyclone Xavier launched the basin’s storm season with a bang.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
+   "date": "2026-11-20T05:01:00.000Z"
   },
   {
    "id": "news:https://www.nasa.gov/image-detail/iss075e0267074/",
@@ -218,6 +875,24 @@
    "date": "2026-11-19T15:33:00.000Z"
   },
   {
+   "id": "news:https://www.nasa.gov/image-article/lake-pelku/",
+   "feed": "nasa",
+   "title": "Lake Pelku",
+   "extract": "An astronaut on the International Space Station captured this photograph of Lake Pelku (near center) as the station orbited above Asia. The International Space Station serves as a unique platform for observing Earth with both hands-on and automated equipment. Station crew members have produced hundreds of thousands of…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/lake-pelku/",
+   "date": "2026-11-19T15:32:39.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+   "feed": "nasa",
+   "title": "NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch",
+   "extract": "NASA, Northrop Grumman, and SpaceX are targeting no earlier than 10:47 a.m. EST, Sunday, Nov. 29, for the next launch delivering science investigations, supplies, and equipment to the International Space Station. The agency also will hold a prelaunch media teleconference on Monday, Nov. 23. Filled with approximately…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+   "date": "2026-11-18T22:19:17.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/",
    "feed": "nasa",
    "title": "Empire State Building Goes Gold for Voyager",
@@ -225,6 +900,51 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55658604092-c6f0765cc5-o.jpg",
    "url": "https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/",
    "date": "2026-11-18T17:52:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/sierra-snow-season-spins-up/",
+   "feed": "nasa",
+   "title": "Sierra Snow Season Spins Up",
+   "extract": "A widespread, early-season snowstorm blanketed California’s mountains in white in mid-November 2026.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/sierra-snow-season-spins-up/",
+   "date": "2026-11-18T05:01:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/",
+   "feed": "nasa",
+   "title": "NASA Launches Nuclear Power Systems Student Contest",
+   "extract": "NASA’s Power to Explore Student Challenge kicked off Tuesday, Nov. 17. The science, engineering, technology, and mathematics (STEM) challenge invites kindergarten through 12th grade students in the United States to learn about space nuclear power systems and illustrate how these nuclear “batteries” could help power…",
+   "image": null,
+   "url": "https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/",
+   "date": "2026-11-17T22:02:48.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure/",
+   "feed": "nasa",
+   "title": "NASA to Cover 35th SpaceX Resupply Mission Space Station Departure",
+   "extract": "Editor’s note: This advisory was updated on Nov. 19, 2026, to reflect changes to the splashdown time. Editor’s note: This advisory was updated on Nov. 18, 2026, to reflect changes to coverage and the return timeline. NASA and its international partners are set to receive scientific research samples and hardware as a…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure/",
+   "date": "2026-11-17T19:16:22.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/station/nicer-status-updates/",
+   "feed": "nasa",
+   "title": "NICER Status Updates",
+   "extract": "November 17, 2026 NASA’s NICER Telescope Ends Science Operations After studying the universe for six and a half years beyond its initial mission, NASA’s NICER (Neutron star Interior Composition Explorer) telescope on the International Space Station has ended science operations. The mission and space station teams are…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/station/nicer-status-updates/",
+   "date": "2026-11-17T18:18:16.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
+   "feed": "nasa",
+   "title": "NASA to Conduct Low-Altitude Flights Over Texas Farmland",
+   "extract": "Editor’s Note: This article was originally published on Oct. 15, 2026, and has been updated to correct the location and update the duration of the flight deployment. A NASA Dynamic Aviation A200 aircraft will conduct low-flying research flights over farmland near Amarillo, Texas, from Thursday, Oct. 22, through Monday,…",
+   "image": null,
+   "url": "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
+   "date": "2026-11-17T17:12:20.000Z"
   },
   {
    "id": "news:https://www.nasa.gov/image-detail/iss075e0253155/",
@@ -254,6 +974,15 @@
    "date": "2026-11-13T16:41:00.000Z"
   },
   {
+   "id": "news:https://www.nasa.gov/missions/artemis/i-am-artemis-katie-spicer/",
+   "feed": "nasa",
+   "title": "I Am Artemis: Katie Spicer",
+   "extract": "For Katie Spicer, embracing opportunity and challenge has led to giant leaps during her time at NASA. Now as the NASA lander integration lead for Blue Origin’s Blue Moon Mark 2 lander, one of the commercially provided human landing systems for NASA’s Artemis program, Spicer will have her handprint on history. Spicer…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/artemis/i-am-artemis-katie-spicer/",
+   "date": "2026-11-12T20:10:02.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/55640210122-dae9d5e6b9-o/",
    "feed": "nasa",
    "title": "Heart in the Sky at NASA Kennedy",
@@ -263,6 +992,15 @@
    "date": "2026-11-12T19:14:00.000Z"
   },
   {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/armstrong/through-nasas-lens-capturing-space-shuttle-endeavours-move-to-la/",
+   "feed": "nasa",
+   "title": "Through NASA’s Lens: Capturing Space Shuttle Endeavour’s Move to LA",
+   "extract": "As a new exhibit opens showcasing NASA’s space shuttle Endeavour, NASA photographers look back at the final mission. These photographers documented the iconic images shared around the world on Sept. 21, 2012, while millions watched space shuttle Endeavour fly on top of the agency’s 747 Shuttle Carrier Aircraft for the…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/armstrong/through-nasas-lens-capturing-space-shuttle-endeavours-move-to-la/",
+   "date": "2026-11-12T13:00:00.000Z"
+  },
+  {
    "id": "news:https://www.nasa.gov/image-detail/photos-from-chapea-mission-2-arranged-around-boot-print/",
    "feed": "nasa",
    "title": "CHAPEA Crew Leaves a Mark",
@@ -270,6 +1008,798 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e425219orig.jpg",
    "url": "https://www.nasa.gov/image-detail/photos-from-chapea-mission-2-arranged-around-boot-print/",
    "date": "2026-11-10T15:39:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/20261106-artemiscelebrationgala-sl1-4202/",
+   "feed": "nasa",
+   "title": "Astronauts Across Generations Share the Stage",
+   "extract": "On Nov. 6, 2026, Purpose Entertainment hosted the Artemis Celebration Gala at NASA's Kennedy Space Center Visitor Complex in Merritt Island, Florida. Held on the eve of NASA's MAX POWER event, the gala celebrated the explorers, innovators, and visionaries advancing the next era of human spaceflight. The event honored…",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/20261106-artemiscelebrationgala-sl1-4202.jpg",
+   "url": "https://www.nasa.gov/image-detail/20261106-artemiscelebrationgala-sl1-4202/",
+   "date": "2026-11-09T16:57:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/astronauts-across-generations-share-the-stage/",
+   "feed": "nasa",
+   "title": "Astronauts Across Generations Share the Stage",
+   "extract": "On Nov. 6, 2026, Purpose Entertainment hosted the Artemis Celebration Gala at NASA’s Kennedy Space Center Visitor Complex in Merritt Island, Florida. Held on the eve of NASA’s MAX POWER event, the gala celebrated the explorers, innovators, and visionaries advancing the next era of human spaceflight. The event honored…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/astronauts-across-generations-share-the-stage/",
+   "date": "2026-11-09T16:56:29.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future/",
+   "feed": "nasa",
+   "title": "MAX POWER: NASA’s Inaugural Aerospace Expo Ignites America’s Future",
+   "extract": "Thousands gathered over several days in early November to experience MAX POWER – NASA’s first exhibition of America’s superiority in space, aeronautics, and technology on and around the agency’s Kennedy Space Center in Florida. The multi-day, family-friendly event honored the nation’s 250th anniversary and served as a…",
+   "image": null,
+   "url": "https://www.nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future/",
+   "date": "2026-11-09T16:07:10.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/hubble-m30-potm2610a/",
+   "feed": "nasa",
+   "title": "M30's Sparkling Stars",
+   "extract": "This NASA/ESA Hubble Space Telescope image features the globular star cluster called Messier 30 (M30), also called NGC 7099.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/hubble-m30-potm2610a.jpg",
+   "url": "https://www.nasa.gov/image-detail/hubble-m30-potm2610a/",
+   "date": "2026-11-06T16:28:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/iss075e0227352/",
+   "feed": "nasa",
+   "title": "Midwestern City Lights",
+   "extract": "City lights from the midwestern United States to the East Coast sparkle across the landscape a couple of hours before sunrise.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0227352orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/iss075e0227352/",
+   "date": "2026-11-05T15:23:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/midwestern-city-lights/",
+   "feed": "nasa",
+   "title": "Midwestern City Lights",
+   "extract": "City lights from the Midwestern United States to the East Coast sparkle across the landscape a couple of hours before sunrise on Oct. 18, 2026. Major urban areas visible in the photograph include Chicago, Illinois; Detroit, Michigan; and the New York metropolitan region. The International Space Station was orbiting 259…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/midwestern-city-lights/",
+   "date": "2026-11-05T15:17:19.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-announces-x-70-experimental-aircraft-to-advance-flight-research/",
+   "feed": "nasa",
+   "title": "NASA Announces X-70 Experimental Aircraft to Advance Flight Research",
+   "extract": "On Wednesday, NASA unveiled its newest experimental aircraft, the X-70 Fractal, during the UP.Summit at the agency’s Kennedy Space Center in Florida. This high-performance, highly adaptable research platform is designed to accelerate the development and testing of advanced aviation technologies. The crewed X-70…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-announces-x-70-experimental-aircraft-to-advance-flight-research/",
+   "date": "2026-11-05T01:43:21.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+   "feed": "nasa",
+   "title": "NASA Shares Plans to Accelerate Artemis, Return to Moon",
+   "extract": "In an update on Oct. 23, NASA Administrator Jared Isaacman and other agency leaders shared the agency’s path to returning Americans to the lunar surface in 2028. Agency leadership provided updates on the previously announced acceleration plans for the Artemis program, advancing toward the agency’s Artemis III test…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+   "date": "2026-11-04T21:04:10.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-announces-ka-band-satellite-relay-awards-for-space-communications/",
+   "feed": "nasa",
+   "title": "NASA Announces Ka-Band Satellite Relay Awards for Space Communications",
+   "extract": "NASA selected three companies on Wednesday to perform work to develop Ka-band space relay capability concepts that are compatible with current missions in space, ensuring service continuity for existing spacecraft without requiring modifications to their onboard systems. Through this work, NASA will aim to acquire…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-announces-ka-band-satellite-relay-awards-for-space-communications/",
+   "date": "2026-11-04T18:00:02.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings/",
+   "feed": "nasa",
+   "title": "NASA Navigation Experiment Shows Promise for Planetary Landings",
+   "extract": "NASA successfully demonstrated technology designed to help spacecraft autonomously navigate to safe landing sites on the Moon and on other planets. An Alta-X drone equipped with the agency’s Safe and Precise Landing – Integrated Capabilities Evolution (SPLICE) guidance, navigation, and control payload completed…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings/",
+   "date": "2026-11-04T16:52:43.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/full-res-for-display-1-3/",
+   "feed": "nasa",
+   "title": "Hubble Reveals Cosmic Mystery",
+   "extract": "This is an image from NASA’s Hubble Space Telescope of NGC 4449, one of the dwarf galaxies in the Galaxies Losing Oxygen via Winds (GLOW) study. Researchers found that dwarf galaxies can hold onto only a small fraction of the oxygen made by their stars.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/full-res-for-display-1.png",
+   "url": "https://www.nasa.gov/image-detail/full-res-for-display-1-3/",
+   "date": "2026-11-04T16:07:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/iss075e0253663/",
+   "feed": "nasa",
+   "title": "Astronaut and Earth",
+   "extract": "CSA (Canadian Space Agency) astronaut and Expedition 75 flight engineer Joshua Kutryk is pictured during a spacewalk with his spacesuit's helmet visor down to install a new roll-out solar array on the International Space Station's port side truss structure.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0253663orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/iss075e0253663/",
+   "date": "2026-11-03T16:38:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/astronaut-and-earth/",
+   "feed": "nasa",
+   "title": "Astronaut and Earth",
+   "extract": "CSA (Canadian Space Agency) astronaut Joshua Kutryk is pictured during the Oct. 29, 2026, spacewalk. The International Space Station was soaring 267 miles above the South Atlantic Ocean at the time of this photograph. Kutryk and NASA astronaut Anil Menon installed a new roll-out solar array on the space station and…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/astronaut-and-earth/",
+   "date": "2026-11-03T16:37:42.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/the-pacifics-busy-storm-season/",
+   "feed": "nasa",
+   "title": "The Pacific’s Busy Storm Season",
+   "extract": "Super Typhoon In-fa developed an unusually large eye, and the remnants of Typhoon Champi transitioned into an extratropical storm that targeted Alaska.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-pacifics-busy-storm-season/",
+   "date": "2026-11-03T05:01:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/",
+   "feed": "nasa",
+   "title": "NASA's CHAPEA Crew \"Returns\" to Earth",
+   "extract": "The four-member Crew Health and Performance Exploration Analog (CHAPEA) crew poses outside for the first time in more than a year following the end of their simulated Mars journey on Oct. 31, 2026.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e424293orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/",
+   "date": "2026-11-02T18:51:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-invites-media-to-northrop-grumman-crs-25-station-resupply-launch/",
+   "feed": "nasa",
+   "title": "NASA Invites Media to Northrop Grumman CRS-25 Station Resupply Launch",
+   "extract": "Media accreditation is open for the next launch to deliver NASA science investigations, supplies, and equipment to the International Space Station. A Northrop Grumman Cygnus XL spacecraft will launch in November to the orbital laboratory on a SpaceX Falcon 9 rocket for NASA. The mission is known as NASA’s Northrop…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-northrop-grumman-crs-25-station-resupply-launch/",
+   "date": "2026-11-02T17:33:22.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-releases-max-power-key-events-for-media-participants/",
+   "feed": "nasa",
+   "title": "NASA Releases MAX POWER Key Events for Media, Participants",
+   "extract": "America’s newest aerospace expo and air show – MAX POWER – is fast approaching, and NASA has announced key events beginning Friday, Nov. 6, and running through Sunday, Nov. 8, hosted on and near the agency’s Kennedy Space Center in Florida. Through multiple park experiences at MAX POWER, NASA and a variety of external…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-releases-max-power-key-events-for-media-participants/",
+   "date": "2026-10-30T19:31:02.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/full-res-for-display-6/",
+   "feed": "nasa",
+   "title": "NASA's James Webb Space Telescope Captures Eerie Cat's Head",
+   "extract": "NASA’s James Webb Space Telescope’s mid-infrared view reveals intricate structures within the Cat's Head Nebula, traced by the emission from warm dust and carbon-based molecules excited by starlight.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/full-res-for-display.png",
+   "url": "https://www.nasa.gov/image-detail/full-res-for-display-6/",
+   "date": "2026-10-30T15:57:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/johnson/halloween-aboard-the-international-space-station/",
+   "feed": "nasa",
+   "title": "Halloween Aboard the International Space Station",
+   "extract": "Although no ghouls, goblins, or trick-or-treaters come knocking at the International Space Station’s front hatch, crew members aboard the orbiting laboratory still like to get in the Halloween spirit. Whether individually or as an entire crew, they dress up in sometimes spooky, sometimes scary, but always creative…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/halloween-aboard-the-international-space-station/",
+   "date": "2026-10-29T21:44:23.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/55606049603-e8822462fe-o/",
+   "feed": "nasa",
+   "title": "NASA's Hubble Marks Way for Roman Space Telescope",
+   "extract": "A sinuous spiral galaxy (center) appears in the same field of view as a vivid gravitational lens (right corner) in this Hubble image.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55606049603-e8822462fe-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/55606049603-e8822462fe-o/",
+   "date": "2026-10-29T15:02:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/jpl/caltech-names-artemis-ii-commander-reid-wiseman-as-nasa-jpl-deputy/",
+   "feed": "nasa",
+   "title": "Caltech Names Artemis II Commander Reid Wiseman as NASA JPL Deputy",
+   "extract": "Artemis II Commander Reid Wiseman has been named Caltech associate vice president and deputy director of NASA’s Jet Propulsion Laboratory in Southern California. The emeritus astronaut and retired U.S. Navy captain begins his new role at NASA’s center of excellence for robotics and deep space exploration and at…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/jpl/caltech-names-artemis-ii-commander-reid-wiseman-as-nasa-jpl-deputy/",
+   "date": "2026-10-29T02:49:59.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/artemis-iii-sls-core-stage-joins-boosters-at-kennedy/",
+   "feed": "nasa",
+   "title": "Artemis III SLS Core Stage Joins Boosters at Kennedy",
+   "extract": "NASA’s Artemis III SLS (Space Launch System) core stage is integrated alongside the twin solid rocket boosters on Oct. 28 inside the Vehicle Assembly Building’s High Bay 3 at NASA’s Kennedy Space Center in Florida. Technicians lifted the 212-foot rocket stage from the facility’s High Bay 2 using a one-of-a kind lifting…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-core-stage-joins-boosters-at-kennedy/",
+   "date": "2026-10-28T18:59:44.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/aeronautics/nasa-challenge-drone-entrepreneur/",
+   "feed": "nasa",
+   "title": "NASA University Challenge Ignites Trajectory of Drone Entrepreneur",
+   "extract": "Five years ago, Gavin Gardner was a Michigan State University engineering student researching next-generation drone technology as part of a NASA grant. Garder expected the research to be demanding – but he was surprised that navigating the financial side of the work presented an even greater challenge. Although Gardner…",
+   "image": null,
+   "url": "https://www.nasa.gov/aeronautics/nasa-challenge-drone-entrepreneur/",
+   "date": "2026-10-28T18:00:28.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/stars-brewing-in-a-nebulous-cauldron/",
+   "feed": "nasa",
+   "title": "Webb Sees Turbulent Star Nursery",
+   "extract": "In this Picture of the Month from the NASA/ESA James Webb Space Telescope, we visit a turbulent cauldron of star formation to see what is brewing inside dense clumps of gas.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55604475252-31d25bf2e0-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/stars-brewing-in-a-nebulous-cauldron/",
+   "date": "2026-10-28T15:35:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/1-pia26715-bae-sunshade-inspection-2/",
+   "feed": "nasa",
+   "title": "NASA's Neo Surveyor Sunshade",
+   "extract": "The large sunshade of NASA’s Near-Earth Object Surveyor mission is inspected by a technician at BAE Systems Space & Mission Systems in Boulder, Colorado, in late July.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/1-pia26715-bae-sunshade-inspection-1.jpg",
+   "url": "https://www.nasa.gov/image-detail/1-pia26715-bae-sunshade-inspection-2/",
+   "date": "2026-10-27T18:02:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-invites-media-to-moon-landing-simulation-experience-in-california/",
+   "feed": "nasa",
+   "title": "NASA Invites Media to Moon Landing Simulation Experience in California",
+   "extract": "Members of the media are invited to tour a new lunar landing simulator at NASA’s Ames Research Center in California's Silicon Valley on Thursday, Oct. 29, and Friday, Oct. 30.",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-moon-landing-simulation-experience-in-california/",
+   "date": "2026-10-26T17:13:44.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/mike-lippert-x-59-lbfd-flight-39-3/",
+   "feed": "nasa",
+   "title": "NASA's X-59 Aircraft and Test Pilot",
+   "extract": "NASA test pilot Mike Lippert poses for a photo ahead of his first time flying the agency's X-59 quiet supersonic research aircraft on Oct. 21, 2026.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/afrc2026-0227-51.jpg",
+   "url": "https://www.nasa.gov/image-detail/mike-lippert-x-59-lbfd-flight-39-3/",
+   "date": "2026-10-26T15:29:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/nasas-x-59-aircraft-and-test-pilot/",
+   "feed": "nasa",
+   "title": "NASA’s X-59 Aircraft and Test Pilot",
+   "extract": "NASA test pilot Mike Lippert poses for a photo ahead of his first time flying the agency’s X-59 quiet supersonic research aircraft on Oct. 21, 2026. The X-59 has flown numerous times since its inaugural flight in November 2025; its first supersonic flight was on June 5, 2026. Lippert took off from NASA’s Armstrong…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/nasas-x-59-aircraft-and-test-pilot/",
+   "date": "2026-10-26T15:25:47.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+   "feed": "nasa",
+   "title": "NASA, Partners Accelerate Lander Development for 2028 Moon Missions",
+   "extract": "As NASA returns humans to the lunar surface and establishes a long-term presence on our closest celestial neighbor, the agency and commercial human landing system providers Blue Origin and SpaceX have streamlined the designs and changed both concepts of operations for its future crewed landers. Since NASA established…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+   "date": "2026-10-23T22:39:39.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/",
+   "feed": "nasa",
+   "title": "NASA’s Artemis III Mission to Test Future Moon Lander Operations",
+   "extract": "Before astronauts return to the lunar surface, NASA will first conduct one of the most ambitious and complex test missions in the agency’s history. Launching in 2027, Artemis III will send NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano aboard the…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/",
+   "date": "2026-10-23T22:37:53.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/ssc-20261021-s00947horig/",
+   "feed": "nasa",
+   "title": "RS-25 Engine Tests at NASA Stennis",
+   "extract": "Teams at NASA’s Stennis Space Center near Bay St. Louis, Mississippi tested RS-25 engine No. 10001 on Oct. 21, 2026.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ssc-20261021-s00947horig.jpg",
+   "url": "https://www.nasa.gov/image-detail/ssc-20261021-s00947horig/",
+   "date": "2026-10-23T18:59:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/hubble-ngc1827-1-flat-final/",
+   "feed": "nasa",
+   "title": "Spiral's Edge",
+   "extract": "This NASA Hubble Space Telescope image features the edge-on, intermediate spiral galaxy NGC 1827, located roughly 37 million light-years away in the constellation Columba, the Dove.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/hubble-ngc1827-1-flat-final.jpg",
+   "url": "https://www.nasa.gov/image-detail/hubble-ngc1827-1-flat-final/",
+   "date": "2026-10-22T21:36:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/fires-char-new-guinea/",
+   "feed": "nasa",
+   "title": "Fires Char New Guinea",
+   "extract": "Emissions on both sides of the island are unusually high as human-set fires spread in a landscape parched by drought.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/fires-char-new-guinea/",
+   "date": "2026-10-22T04:01:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-to-conduct-ncaa-flyover-engage-fans-at-university-of-alabama/",
+   "feed": "nasa",
+   "title": "NASA to Conduct NCAA Flyover, Engage Fans at University of Alabama",
+   "extract": "As part of the agency’s Inspiration Tour, NASA will conduct a flyover at the University of Alabama vs. Texas A&M football game in Tuscaloosa, Alabama, on Saturday, Oct. 24. NASA Administrator Jared Isaacman will pilot one of three F-5 fighter jets during the flyover, highlighting NASA’s contributions to aeronautics and…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-to-conduct-ncaa-flyover-engage-fans-at-university-of-alabama/",
+   "date": "2026-10-21T16:31:11.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/iss075e0190239/",
+   "feed": "nasa",
+   "title": "Science on the Space Station with NASA Astronaut Jessica Watkins",
+   "extract": "NASA astronaut and Expedition 75 flight engineer Jessica Watkins works inside the Kibo laboratory module's Life Science Glovebox, safely mixing living cell samples with a bioink and then filling a special cartridge with the cell‑ink mixture.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/iss075e0190239orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/iss075e0190239/",
+   "date": "2026-10-21T15:07:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/science-on-the-space-station-with-nasa-astronaut-jessica-watkins/",
+   "feed": "nasa",
+   "title": "Science on the Space Station with NASA Astronaut Jessica Watkins",
+   "extract": "NASA astronaut and Expedition 75 flight engineer Jessica Watkins works inside the Kibo laboratory module’s Life Science Glovebox on Oct. 9, 2026, safely mixing living cell samples with a bioink and then filling a special cartridge with the cell‑ink mixture. The advanced research operations were part of the…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/science-on-the-space-station-with-nasa-astronaut-jessica-watkins/",
+   "date": "2026-10-21T15:05:08.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/nasas-casals-instrument-bridges-gaps-in-3d-maps-of-earths-surface/",
+   "feed": "nasa",
+   "title": "NASA’s CASALS Instrument Bridges Gaps in 3D Maps of Earth’s Surface",
+   "extract": "From orbit, today’s space-based laser instruments measure Earth’s forests and terrain one narrow line at a time. Between those lines are enormous gaps that include millions of acres of land scientists never directly measure. NASA’s CASALS instrument will blend machine learning with an ultra-compact lidar instrument to…",
+   "image": null,
+   "url": "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/nasas-casals-instrument-bridges-gaps-in-3d-maps-of-earths-surface/",
+   "date": "2026-10-21T12:17:58.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/extratropical-cyclone-whips-past-iceland/",
+   "feed": "nasa",
+   "title": "Extratropical Cyclone Whips Past Iceland",
+   "extract": "The powerful low-pressure system formed over the North Atlantic out of the remnants of Hurricane Isaias.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/extratropical-cyclone-whips-past-iceland/",
+   "date": "2026-10-21T04:01:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module/",
+   "feed": "nasa",
+   "title": "NASA’s SR-1 Freedom Advances with Progress on Nuclear Power Module",
+   "extract": "Destined for Mars and beyond, NASA’s Space Reactor-1 (SR-1) Freedom will be humanity’s first fission-powered spacecraft to travel outside Earth orbit. Announced during NASA’s “Ignition” event, this mission will demonstrate nuclear electric propulsion in deep space, and progress is underway on its key element: the…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/glenn/sr-1-freedom-advances-with-progress-on-nuclear-power-module/",
+   "date": "2026-10-20T18:11:33.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/science-research/aeronautics-research/nasa-experimental-mars-helicopter-blade-designs-target-longer-flights/",
+   "feed": "nasa",
+   "title": "NASA Experimental Mars Helicopter Blade Designs Target Longer Flights",
+   "extract": "NASA researchers are developing the future of flight on Mars, laying the groundwork for helicopters with the ability to fly higher and farther while conducting science on the Red Planet. Using high-fidelity computer simulations and wind tunnel tests, engineers are reimagining the rotorcraft blades that could carry the…",
+   "image": null,
+   "url": "https://www.nasa.gov/science-research/aeronautics-research/nasa-experimental-mars-helicopter-blade-designs-target-longer-flights/",
+   "date": "2026-10-20T16:02:35.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+   "feed": "nasa",
+   "title": "NASA Provides Progress Update on Moon Base Rovers",
+   "extract": "As NASA works to build the Moon Base, crewed and robotic lunar rovers will play a crucial role during early development through technology demonstrations, astronaut transport, terrain mapping, scientific investigations, and resource prospecting. Data from these early missions will inform future mobility systems and…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+   "date": "2026-10-20T15:00:10.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/55572978759-545472774e-o/",
+   "feed": "nasa",
+   "title": "Webb Captures Stellar Jets",
+   "extract": "NASA’s James Webb Space Telescope has revealed many protostars and stars within the glowing gases of NGC 7129. Hot, atomic hydrogen gas is shown here in the golden region, while cooler, molecular hydrogen gas, shocked by embedded protostars, is represented in red.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55572978759-545472774e-o.png",
+   "url": "https://www.nasa.gov/image-detail/55572978759-545472774e-o/",
+   "date": "2026-10-20T14:45:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/glenn/acoustics-software/",
+   "feed": "nasa",
+   "title": "Software",
+   "extract": "Research teams at NASA Glenn are involved in developing theory and software to predict the noise from aircraft engines. This software helps engineers to design and analyze new and improved aircraft propulsion systems. Copies of our software can be requested from the NASA Software Catalog. JeNo Development of jet noise…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/glenn/acoustics-software/",
+   "date": "2026-10-19T18:11:40.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/glenn/acoustics-experimental-facilities/",
+   "feed": "nasa",
+   "title": "Experimental Facilities",
+   "extract": "Research teams at NASA Glenn perform experiments in world-class facilities such as the 9- by 15-Foot Low Speed Wind Tunnel, the Aero-Acoustic Propulsion Laboratory, the Small Hot Jet Acoustic Rig, the Nozzle Acoustic Test Rig, the DGEN Aero-propulsion Research Turbofan, and the Acoustical Testing Laboratory. 9- by…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/glenn/acoustics-experimental-facilities/",
+   "date": "2026-10-19T18:08:52.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/glenn/acoustics-instrumentation/",
+   "feed": "nasa",
+   "title": "Instrumentation",
+   "extract": "To measure airflow and sound, research teams at the NASA Glenn Research Center use special instrumentation like particle image velocimetry, hot wire anemometry, Raman spectroscopy, microphones in phased arrays or continuously rotating rakes. The global aviation noise reduction community relies on data from NASA GRC…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/glenn/acoustics-instrumentation/",
+   "date": "2026-10-19T16:37:45.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/1-pia26728-fig-a-curiosity-captures-dawn-breaking-on-wind-carved-cliffs-2/",
+   "feed": "nasa",
+   "title": "Martian Dawn",
+   "extract": "The captivating shapes of wind-carved crags called yardangs are revealed in this zoomed-in crop of a broader panorama captured by NASA’s Curiosity Mars rover. Scientists are eager to learn more about how the yardang layer formed.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/1-pia26728-fig-a-curiosity-captures-dawn-breaking-on-wind-carved-cliffs.webp",
+   "url": "https://www.nasa.gov/image-detail/1-pia26728-fig-a-curiosity-captures-dawn-breaking-on-wind-carved-cliffs-2/",
+   "date": "2026-10-19T16:05:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/afs-8-101-1320/",
+   "feed": "nasa",
+   "title": "Artemis II Heat Shield After Splashdown",
+   "extract": "Shortly after Artemis II splashdown on April 10, 2026, U.S. Navy divers captured underwater imagery of the Orion spacecraft’s heat shield.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ksc-20260411-navy01-0045orig-rotated.jpg",
+   "url": "https://www.nasa.gov/image-detail/afs-8-101-1320/",
+   "date": "2026-10-16T16:33:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/artemis-ii-heat-shield-after-splashdown/",
+   "feed": "nasa",
+   "title": "Artemis II Heat Shield After Splashdown",
+   "extract": "Shortly after NASA’s Artemis II mission splashed down on April 10, 2026, U.S. Navy divers captured underwater imagery of the Orion spacecraft’s heat shield. In the months after, the agency measured whether the thermal protection system effectively safeguarded the crew and Orion systems as the spacecraft reentered…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/artemis-ii-heat-shield-after-splashdown/",
+   "date": "2026-10-16T16:28:01.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/station/i-am-artemis-allison-mjoen/",
+   "feed": "nasa",
+   "title": "I Am Artemis: Allison Mjoen",
+   "extract": "As the supercooled propellant flowed into the core stage, and NASA’s SLS (Space Launch System) rocket roared to life, Allison Mjoen and her family watched with awe and pride. Mjoen, NASA’s operations manager for the agency’s Exploration Ground Systems Program, helped shape the systems and ground operations that will…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/station/i-am-artemis-allison-mjoen/",
+   "date": "2026-10-16T14:24:29.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/station/iss-research/power-up-roll-out-solar-arrays-boost-space-station-power-supply/",
+   "feed": "nasa",
+   "title": "Power Up: Roll Out Solar Arrays Boost Space Station Power Supply",
+   "extract": "From the International Space Station’s unique position 250 miles above Earth, the Sun is a vital source of energy. Solar power supports the station’s life support systems, daily activities, and hundreds of research investigations that improve life on Earth and prepare humans for deep space exploration. Over the past…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/station/iss-research/power-up-roll-out-solar-arrays-boost-space-station-power-supply/",
+   "date": "2026-10-15T17:30:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/artemis/artemis-2/rigorous-analysis-confirms-nasas-artemis-ii-heat-shield-performance/",
+   "feed": "nasa",
+   "title": "Rigorous Analysis Confirms NASA’s Artemis II Heat Shield Performance",
+   "extract": "NASA’s Artemis II mission sent four astronauts around the Moon and brought them safely back to Earth, laying a foundation for crewed flights to the Moon’s surface. Additional engineering data analysis of the Orion spacecraft’s heat shield confirmed initial data showing the heat shield performed as expected. In…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/artemis/artemis-2/rigorous-analysis-confirms-nasas-artemis-ii-heat-shield-performance/",
+   "date": "2026-10-15T14:57:21.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/shape-3601-3601/",
+   "feed": "nasa",
+   "title": "Chandra Finds Possible Origin of 'Treble Clef' Waves",
+   "extract": "Astronomers have used NASA’s Chandra X-ray Observatory to break down the cause of a remarkable formation of radio waves they have nicknamed the “Treble Clef” because its distinct shape strongly resembles the musical symbol.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/trebleclef-lg.jpg",
+   "url": "https://www.nasa.gov/image-detail/shape-3601-3601/",
+   "date": "2026-10-15T14:20:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/fires-arrive-in-the-amazon-rainforest/",
+   "feed": "nasa",
+   "title": "Fires Arrive in the Amazon Rainforest",
+   "extract": "During El Niño, a cascade of fires across the tropics begins in equatorial Asia and continues in the central and eastern Amazon.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/fires-arrive-in-the-amazon-rainforest/",
+   "date": "2026-10-15T04:01:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-to-host-news-conference-previewing-us-spacewalks-100-101/",
+   "feed": "nasa",
+   "title": "NASA to Host News Conference Previewing US Spacewalks 100, 101",
+   "extract": "NASA will preview two upcoming spacewalks to complete solar array installation and power augmentation of the International Space Station during a news conference at 2 p.m. EDT, Tuesday, Oct. 20, from NASA’s Johnson Space Center in Houston. NASA will stream the event through a variety of platforms. Learn where to watch…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-to-host-news-conference-previewing-us-spacewalks-100-101/",
+   "date": "2026-10-14T20:13:29.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/learning-resources/nasa-astronauts-to-answer-questions-from-florida-students/",
+   "feed": "nasa",
+   "title": "NASA Astronauts to Answer Questions from Florida Students",
+   "extract": "Editor’s Note: This article was updated Thursday, Oct. 15, 2026, to reflect a change to the event start time. Students in Florida will hear from NASA astronauts Jessica Watkins and Luke Delaney as they answer prerecorded STEM questions while aboard the International Space Station. The Earth-to-space call will begin at…",
+   "image": null,
+   "url": "https://www.nasa.gov/learning-resources/nasa-astronauts-to-answer-questions-from-florida-students/",
+   "date": "2026-10-14T19:12:51.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/nasas-spacex-crs-35-launch/",
+   "feed": "nasa",
+   "title": "NASA’s SpaceX CRS-35 Launch Jellyfish",
+   "extract": "The exhaust plumes of a SpaceX Falcon 9 rocket carrying the company’s Dragon spacecraft are seen illuminated by sunlight against the predawn sky during the launch of NASA’s SpaceX CRS-35 mission, Tuesday, Oct. 13, 2026, as seen from Cocoa Beach, Florida. The light makes the plumes look like a jellyfish in the sky.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/nhq20261013-admin-0005orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/nasas-spacex-crs-35-launch/",
+   "date": "2026-10-14T15:19:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/langley/nasa-develops-batteries-to-power-humanitys-return-to-moon/",
+   "feed": "nasa",
+   "title": "NASA Develops Batteries to Power Humanity’s Return to Moon",
+   "extract": "If you’ve ever had your car start sluggishly, or not at all, on a particularly frigid winter morning, you know standard batteries do not like extreme cold. That’s why NASA researchers are working to develop a battery that could function in the brutal cold of the Moon’s South Pole, where nighttime temperatures plunge to…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasa-develops-batteries-to-power-humanitys-return-to-moon/",
+   "date": "2026-10-14T14:41:21.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-to-discuss-artemis-acceleration-status-of-upcoming-moon-missions/",
+   "feed": "nasa",
+   "title": "NASA to Discuss Artemis Acceleration, Status of Upcoming Moon Missions",
+   "extract": "NASA will provide an update on its plans to return American astronauts to the surface of the Moon by 2028 at 2 p.m. EDT, Friday, Oct. 23, at the agency’s Kennedy Space Center in Florida. Learn where to watch online: https://www.nasa.gov/live Participants in the briefing include: The update will include details about…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-to-discuss-artemis-acceleration-status-of-upcoming-moon-missions/",
+   "date": "2026-10-14T13:32:25.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/hurricane-simon-lurks-off-the-mexican-coast/",
+   "feed": "nasa",
+   "title": "Hurricane Simon Lurks Off the Mexican Coast",
+   "extract": "Though it remained offshore, the storm lashed coastal areas with high winds and flooding—and produced remarkable rippling patterns in the upper atmosphere.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/hurricane-simon-lurks-off-the-mexican-coast/",
+   "date": "2026-10-14T04:01:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/afs-8-101-1315/",
+   "feed": "nasa",
+   "title": "Transporter-18 SmallSats Encapsulation",
+   "extract": "Three NASA-supported small spacecraft, shown along with many commercial payloads, before being encapsulated in a SpaceX Falcon 9. The rocket launched the payloads into low-Earth orbit at 11:32 a.m. PDT Thursday, Oct. 1, 2026, as part of the company’s Transporter-18 mission from Space Launch Complex 4 East at Vandenberg…",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ksc-20261001-ph-spx01-0001orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/afs-8-101-1315/",
+   "date": "2026-10-13T17:52:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
+   "feed": "nasa",
+   "title": "NASA JPL Testing Readies Voyager Technologies Lander for Moon Mission",
+   "extract": "A commercial lander that will be at the forefront of NASA’s efforts to establish a Moon Base, humanity’s first lunar outpost, has passed a series of critical tests at the agency’s Jet Propulsion Laboratory in Southern California. The tests simulated the extreme temperatures and vacuum of space, as well as the intense…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
+   "date": "2026-10-13T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-science-cargo-launch-on-35th-spacex-resupply-mission-to-station/",
+   "feed": "nasa",
+   "title": "NASA Science, Cargo Launch on 35th SpaceX Resupply Mission to Station",
+   "extract": "NASA’s SpaceX 35th commercial resupply mission lifted off at 6:33 a.m. EDT Tuesday aboard a Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida, carrying more than 6,300 pounds of supplies and hardware, bound for the International Space Station. Following its successful launch,…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-on-35th-spacex-resupply-mission-to-station/",
+   "date": "2026-10-13T11:12:18.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/missions/station/nasas-spacex-crs-35-mission-to-launch-health-research/",
+   "feed": "nasa",
+   "title": "NASA’s SpaceX CRS-35 Mission to Launch Health Research",
+   "extract": "NASA experiments focused on human and plant health and drug-resistant organisms will travel to the International Space Station aboard SpaceX’s 35th Commercial Resupply Services mission for the agency from Cape Canaveral Space Force Station in Florida, advancing research that benefits life on Earth and future…",
+   "image": null,
+   "url": "https://science.nasa.gov/missions/station/nasas-spacex-crs-35-mission-to-launch-health-research/",
+   "date": "2026-10-12T17:45:27.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-to-conduct-flyover-engage-nfl-fans-at-metlife-stadium/",
+   "feed": "nasa",
+   "title": "NASA to Conduct Flyover, Engage NFL Fans at MetLife Stadium",
+   "extract": "As part of the agency’s Inspiration Tour flyover, NASA Administrator Jared Isaacman will pilot one of three F-5 fighter jets to kick off the New York Jets vs. Cleveland Browns game in East Rutherford, New Jersey, on Sunday, Oct. 11. NASA team members will engage with fans at the agency’s Experience Zone, located at the…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-to-conduct-flyover-engage-nfl-fans-at-metlife-stadium/",
+   "date": "2026-10-10T14:18:59.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/ames/nasa-demonstrates-next-generation-heat-shield-technologies/",
+   "feed": "nasa",
+   "title": "NASA Demonstrates Next-Generation Heat Shield Technologies",
+   "extract": "NASA is testing heat shields that can keep astronauts safe as they return from missions to the Moon and Mars in an unusual way: by taking out the trash. When Northrop Grumman 24th cargo resupply mission for NASA undocked from the International Space Station, it carried a fleet of 12 small, experimental capsules…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/ames/nasa-demonstrates-next-generation-heat-shield-technologies/",
+   "date": "2026-10-09T16:59:24.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/galaxies-in-a-cosmic-house-of-mirrors/",
+   "feed": "nasa",
+   "title": "Cosmic House of Mirrors",
+   "extract": "This NASA/ESA/CSA James Webb Space Telescope Picture of the Month features galaxies in incredible detail that have been warped and multiplied like they’ve stepped into a house of mirrors.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55558916046-731625cbe5-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/galaxies-in-a-cosmic-house-of-mirrors/",
+   "date": "2026-10-09T14:28:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/nasas-spacex-crew-12-splashdown-2/",
+   "feed": "nasa",
+   "title": "Crew-12 Returns to Earth",
+   "extract": "The SpaceX Crew Dragon Freedom spacecraft is seen as it lands with NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos cosmonaut Andrey Fedyaev aboard in the Pacific Ocean off the coast of Los Angeles, Calif., Thursday, Oct. 8, 2026.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55577377940-a59482db3e-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/nasas-spacex-crew-12-splashdown-2/",
+   "date": "2026-10-08T18:53:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/crew-12-returns-to-earth/",
+   "feed": "nasa",
+   "title": "Crew-12 Returns to Earth",
+   "extract": "The SpaceX Crew Dragon Freedom spacecraft is seen moments before splashing down in the Pacific Ocean off the coast of California in this Oct. 8, 2026, photograph. Aboard were NASA’s SpaceX Crew-12 members NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/crew-12-returns-to-earth/",
+   "date": "2026-10-08T18:52:27.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasas-spacex-crew-12-splashes-down-sets-briefing-to-discuss-mission/",
+   "feed": "nasa",
+   "title": "NASA’s SpaceX Crew‑12 Splashes Down, Sets Briefing to Discuss Mission",
+   "extract": "After more than seven months aboard the International Space Station, NASA’s SpaceX Crew-12 mission safely splashed down Thursday in the Pacific Ocean off the coast of Los Angeles. The crew members will discuss their science mission during a news conference at 3:30 p.m. EDT, Thursday, Oct. 15, at the agency’s Johnson…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasas-spacex-crew-12-splashes-down-sets-briefing-to-discuss-mission/",
+   "date": "2026-10-08T17:02:28.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-sets-coverage-for-spacex-35th-station-resupply-launch-arrival/",
+   "feed": "nasa",
+   "title": "NASA Sets Coverage for SpaceX 35th Station Resupply Launch, Arrival",
+   "extract": "Editor’s Note: This advisory was updated on Oct. 15, 2026, to reflect the revised spacecraft docking timeline. NASA and SpaceX are targeting 6:33 a.m. EDT, Tuesday, Oct. 13, for the next launch to deliver science investigations, supplies, and equipment, including the final set of International Space Station Roll-Out…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-spacex-35th-station-resupply-launch-arrival/",
+   "date": "2026-10-07T21:16:42.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/general/nasas-spacex-35th-commercial-resupply-mission-overview/",
+   "feed": "nasa",
+   "title": "NASA’s SpaceX 35th Commercial Resupply Mission Overview",
+   "extract": "NASA and SpaceX are targeting no earlier than Tuesday, Oct. 13 to launch scientific investigations, supplies, and equipment to the International Space Station.",
+   "image": null,
+   "url": "https://www.nasa.gov/general/nasas-spacex-35th-commercial-resupply-mission-overview/",
+   "date": "2026-10-07T20:17:16.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/fd07_impact-flashes/",
+   "feed": "nasa",
+   "title": "Artemis II Crew Moon Photo Annotations",
+   "extract": "A visualization of a dark Moon eclipsing the Sun is marked with handwritten notes in this April 6, 2026, screenshot from an Artemis II crew member's tablet.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/art002e016252.jpg",
+   "url": "https://www.nasa.gov/image-detail/fd07_impact-flashes/",
+   "date": "2026-10-07T15:46:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/artemis-ii-crew-moon-photo-annotations/",
+   "feed": "nasa",
+   "title": "Artemis II Crew Moon Photo Annotations",
+   "extract": "A visualization of a dark Moon eclipsing the Sun is marked with handwritten notes in this April 6, 2026, screenshot from an Artemis II crew member’s tablet. NASA astronauts Reid Wiseman (in blue) and Victor “Ike” Glover (in green) and CSA (Canadian Space Agency) Jeremy Hansen (in red) observed impact flashes and their…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/artemis-ii-crew-moon-photo-annotations/",
+   "date": "2026-10-07T15:44:59.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-to-cover-northrop-grumman-crs-24-spacecraft-departure/",
+   "feed": "nasa",
+   "title": "NASA to Cover Northrop Grumman CRS-24 Spacecraft Departure",
+   "extract": "Editor’s Note: This advisory was updated Oct. 8, 2026, to reflect revised timing for the Cygnus XL spacecraft’s deorbit and information about its departure. After delivering more than 11,000 pounds of supplies, science experiments, and other cargo to the International Space Station for NASA, Northrop Grumman’s Cygnus…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-northrop-grumman-crs-24-spacecraft-departure/",
+   "date": "2026-10-06T18:31:40.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/stsci-01m3cbk3t6srkp4q7wv9cgfgw9/",
+   "feed": "nasa",
+   "title": "Astronomers Solve Cosmic Cold Case with NASA Hubble Data",
+   "extract": "This artist’s concept depicts a possible explanation for the unusual chemical abundances NASA’s Hubble Space Telescope detected in the HS 0209+0832 system: a second-generation planet orbiting the white dwarf star.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/stsci-01m3cbk3t6srkp4q7wv9cgfgw9.jpg",
+   "url": "https://www.nasa.gov/image-detail/stsci-01m3cbk3t6srkp4q7wv9cgfgw9/",
+   "date": "2026-10-06T16:17:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-to-stream-spacex-crew-12-return-splashdown-live/",
+   "feed": "nasa",
+   "title": "NASA to Stream SpaceX Crew-12 Return, Splashdown Live",
+   "extract": "NASA and SpaceX are targeting no earlier than 8:05 a.m. EDT, Wednesday, Oct. 7, for the undocking of the agency’s SpaceX Crew-12 mission from the International Space Station, pending weather conditions. An Oct. 7 undock puts NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-to-stream-spacex-crew-12-return-splashdown-live/",
+   "date": "2026-10-05T21:44:40.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/nasas-inspiration-tour-at-lincoln-financial-field/",
+   "feed": "nasa",
+   "title": "NASA Astronaut Christina Koch at Eagles vs. Rams",
+   "extract": "NASA astronaut and mission specialist of the agency's Artemis II mission, Christina Koch, led the fans in singing the Eagles Fight Song from the field at an NFL game between the Philadelphia Eagles and the Los Angeles Rams at Lincoln Financial Field on Sunday, Oct. 4, 2026, in Philadelphia.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/nhq202610040010orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/nasas-inspiration-tour-at-lincoln-financial-field/",
+   "date": "2026-10-05T17:45:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/nasa-testing-aims-at-supercooled-large-droplet-aviation-safety/",
+   "feed": "nasa",
+   "title": "NASA Testing Aims at Supercooled Large Droplet Aviation Safety",
+   "extract": "NASA is leveraging its expertise and enhancing its test facilities to help address a rare but persistent aviation hazard: icing that occurs when aircraft encounter unusually large, very cold water droplets in clouds. The problem, known as “supercooled large droplet icing,” occurs when aircraft fly through clouds…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/nasa-testing-aims-at-supercooled-large-droplet-aviation-safety/",
+   "date": "2026-10-05T15:27:23.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/moon-like-madagascar/",
+   "feed": "nasa",
+   "title": "Moon-Like Madagascar",
+   "extract": "A bright lens of anorthosite, a rock type prevalent on the lunar surface, is cradled within sheared rocks in the country’s south.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/moon-like-madagascar/",
+   "date": "2026-10-05T04:01:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-astronaut-christina-koch-to-join-nfl-fans-in-philadelphia/",
+   "feed": "nasa",
+   "title": "NASA Astronaut Christina Koch to Join NFL Fans in Philadelphia",
+   "extract": "As part of NASA’s ongoing Inspiration Tour, NASA astronaut Christina Koch will highlight America’s strengths in space exploration and aeronautics innovation at the Philadelphia Eagles vs. Los Angeles Rams game in Philadelphia on Sunday, Oct. 4. A self-proclaimed Philadelphia sports fan, Koch is an explorer and engineer…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-astronaut-christina-koch-to-join-nfl-fans-in-philadelphia/",
+   "date": "2026-10-02T19:54:54.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/missions/station/iss-research/heading-home-nasas-spacex-crew-12-concludes-station-science-mission/",
+   "feed": "nasa",
+   "title": "Heading Home: NASA’s SpaceX Crew-12 Concludes Station Science Mission",
+   "extract": "Editor’s note: This article was updated on October 23, 2026, to swap one of the images. NASA’s SpaceX Crew-12 mission is ending, with the crew scheduled to return in early October. NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos cosmonaut Andrey Fedyaev…",
+   "image": null,
+   "url": "https://www.nasa.gov/missions/station/iss-research/heading-home-nasas-spacex-crew-12-concludes-station-science-mission/",
+   "date": "2026-10-02T19:30:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/davinci-heat-test-1/",
+   "feed": "nasa",
+   "title": "NASA's DAVINCI Probe Can Stand the Heat",
+   "extract": "An engineering model of NASA’s DAVINCI (Deep Atmosphere Venus Investigation of Noble gases, Chemistry, and Imaging) descent probe passed a key test that ran from Aug. 28 to Sept. 10, showing it can survive the extreme temperatures of Venus.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/davinci-heat-test-1.jpg",
+   "url": "https://www.nasa.gov/image-detail/davinci-heat-test-1/",
+   "date": "2026-10-02T19:04:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/centers-and-facilities/langley/nasa-model-wing-lights-up-during-first-pressure-sensitive-paint-tests/",
+   "feed": "nasa",
+   "title": "NASA Model Wing Lights Up During First Pressure Sensitive Paint Tests",
+   "extract": "Groundbreaking tests at NASA’s Langley Research Center in Hampton, Virginia, are paving the way for new wind tunnel capabilities for designing the aircraft technologies of the future. In a first-of-its-kind test in NASA Langley’s Transonic Dynamics Tunnel, researchers used unsteady Pressure Sensitive Paint to study how…",
+   "image": null,
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasa-model-wing-lights-up-during-first-pressure-sensitive-paint-tests/",
+   "date": "2026-10-02T16:10:55.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa-opens-applications-for-next-class-of-flight-directors/",
+   "feed": "nasa",
+   "title": "NASA Opens Applications for Next Class of Flight Directors",
+   "extract": "NASA is seeking leaders for one of the most esteemed positions on Earth for human spaceflight: flight director in mission control at the agency’s Johnson Space Center in Houston. This role is critical to advancing American leadership in space exploration, as NASA paves the way for a sustained human presence on the…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa-opens-applications-for-next-class-of-flight-directors/",
+   "date": "2026-10-02T15:49:26.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/rains-swamp-the-gandak-river/",
+   "feed": "nasa",
+   "title": "Rains Swamp the Gandak River",
+   "extract": "After days of torrential rain, the river rose to record-breaking levels in parts of Nepal and India.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/rains-swamp-the-gandak-river/",
+   "date": "2026-10-02T04:01:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/nasas-spacex-crew-13-launch-3/",
+   "feed": "nasa",
+   "title": "NASA’s SpaceX Crew-13 Launches",
+   "extract": "A SpaceX Falcon 9 rocket carrying the company's Dragon spacecraft is launched on NASA’s SpaceX Crew-13 mission to the International Space Station with NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov aboard, Thursday,…",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55563235995-2bae0fafbc-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/nasas-spacex-crew-13-launch-3/",
+   "date": "2026-10-01T18:07:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/nasas-spacex-crew-13-launches/",
+   "feed": "nasa",
+   "title": "NASA’s SpaceX Crew-13 Launches",
+   "extract": "In this Oct. 1, 2026, photo, a SpaceX Falcon 9 rocket and Dragon spacecraft launch from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. The spacecraft is carrying NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/nasas-spacex-crew-13-launches/",
+   "date": "2026-10-01T18:05:38.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasas-spacex-crew-13-launches-to-international-space-station/",
+   "feed": "nasa",
+   "title": "NASA’s SpaceX Crew-13 Launches to International Space Station",
+   "extract": "Four crew members of NASA’s SpaceX Crew-13 mission launched at 11:10 a.m. EDT Thursday from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida for a science expedition aboard the International Space Station. “Crew-13 is another demonstration of America’s unmatched capability in human spaceflight…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasas-spacex-crew-13-launches-to-international-space-station/",
+   "date": "2026-10-01T15:59:24.000Z"
   },
   {
    "id": "news:https://oceanservice.noaa.gov/news/dec26/sapelo-island-50th.html",
@@ -360,6 +1890,132 @@
    "image": null,
    "url": "https://oceanservice.noaa.gov/news/oct26/ioos-ra-awards.html",
    "date": "2026-10-08T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/aug26/czma-public-meetings.html",
+   "feed": "noaa",
+   "title": "NOAA to hold public meetings on California Coastal Management Program",
+   "extract": "Public invited to provide input on the state’s coastal management program and performance evaluation",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/aug26/czma-public-meetings.html",
+   "date": "2026-08-08T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/july26/bathymetric-data.html",
+   "feed": "noaa",
+   "title": "How Removing Lost Crab Traps Is Helping Map the Chesapeake Bay",
+   "extract": "How Removing Lost Crab Traps Is Helping Map the Chesapeake Bay",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/july26/bathymetric-data.html",
+   "date": "2026-07-14T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/july26/transforming-chesapeake.html",
+   "feed": "noaa",
+   "title": "Transforming Chesapeake Bay Water Forecasting",
+   "extract": "A rocky jetty crosses the frame in shallow Bay waters. A wooden walkway follows the jetty halfway, then turns and continues as an L-shaped wooden pier out into the water.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/july26/transforming-chesapeake.html",
+   "date": "2026-07-07T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/jun26/summer-dead-zone.html",
+   "feed": "noaa",
+   "title": "NOAA forecasts an above-average summer 'dead zone' in Gulf of America",
+   "extract": "Low-oxygen conditions are expected to be larger than average, impacting a 7,027 square-mile area.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/jun26/summer-dead-zone.html",
+   "date": "2026-06-16T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/jun26/harmful-algal-bloom-monitoring.html",
+   "feed": "noaa",
+   "title": "Harmful Algal Bloom Monitoring Expands to New Coastal Northeast and Great Lakes Regions",
+   "extract": "The new products for the Northeast coast and Great Lakes strengthen NOAA’s ability to deliver timely, science-based tools for state, local, and regional partners.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/jun26/harmful-algal-bloom-monitoring.html",
+   "date": "2026-06-01T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/may26/el-nino-flooding.html",
+   "feed": "noaa",
+   "title": "El Niño and high tide flooding, a possible double whammy for some coastal communities in 2026",
+   "extract": "The predicted El Niño could mean more high tide flooding for many locations.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/may26/el-nino-flooding.html",
+   "date": "2026-05-15T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/may26/coral-reef-resilience.html",
+   "feed": "noaa",
+   "title": "NOAA releases new National Coral Reef Resilience Strategy",
+   "extract": "",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/may26/coral-reef-resilience.html",
+   "date": "2026-05-06T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/may26/noaaship-greatlakes-survey-2026.html",
+   "feed": "noaa",
+   "title": "NOAA Ship Thomas Jefferson returns to the Great Lakes",
+   "extract": "Marine sectors show increases in jobs and wages",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/may26/noaaship-greatlakes-survey-2026.html",
+   "date": "2026-05-01T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/mar26/economics-national-ocean-watch.html",
+   "feed": "noaa",
+   "title": "New NOAA data reveals strength of the U.S. marine economy",
+   "extract": "Marine sectors show increases in jobs and wages",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/mar26/economics-national-ocean-watch.html",
+   "date": "2026-03-18T13:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/mar26/colossal-coral-mariana-islands.html",
+   "feed": "noaa",
+   "title": "Colossal coral in the Mariana Islands is largest of its kind",
+   "extract": "The 14,500 square foot Porites rus, a species of stony coral, is wider than the length of four school buses and could be more than 2,050 years old.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/mar26/colossal-coral-mariana-islands.html",
+   "date": "2026-03-17T17:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html",
+   "feed": "noaa",
+   "title": "Heartless or hopelessly romantic?",
+   "extract": "This Valentine’s Day season, you may be wondering whether undersea creatures can give their hearts away on the most romantic of holidays. The answer is…complicated. While some may be seen as heartless others have more hearts than you might expect!",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html",
+   "date": "2026-02-11T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/feb26/safeguarding-coasts-from-pollution.html",
+   "feed": "noaa",
+   "title": "Safeguarding coasts from pollution: A look back at 2025",
+   "extract": "NOAA scientists and responders supported 167 maritime emergencies, ranging from oil spills and chemical releases to grounded vessels and large-scale marine debris events.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/feb26/safeguarding-coasts-from-pollution.html",
+   "date": "2026-02-09T15:00:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/jan26/baltimore-water-level-station.html",
+   "feed": "noaa",
+   "title": "NOAA upgrades Baltimore water level station",
+   "extract": "NOS recently installed a new water level station at Maryland’s Baltimore Harbor, replacing an existing temporary station. The station features a new water level sensor, meteorological tower, electronics, and will deliver high-quality data in real time for decades to come.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/jan26/baltimore-water-level-station.html",
+   "date": "2026-01-21T13:30:00.000Z"
+  },
+  {
+   "id": "news:https://oceanservice.noaa.gov/news/jan26/shared-mission-gulf-coast.html",
+   "feed": "noaa",
+   "title": "A shared mission for a cleaner Gulf Coast",
+   "extract": "Abandoned and derelict vessels leach pollutants into marine ecosystems, endanger boaters, and block vital waterways. With NOS’s support, communities throughout the Gulf Coast are coming together to clean up their local waters.",
+   "image": null,
+   "url": "https://oceanservice.noaa.gov/news/jan26/shared-mission-gulf-coast.html",
+   "date": "2026-01-12T13:00:00.000Z"
   }
  ]
 }
