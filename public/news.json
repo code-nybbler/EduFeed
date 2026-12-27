@@ -1,6 +1,15 @@
 {
- "generated": "2026-12-26T15:45:40.181Z",
+ "generated": "2026-12-27T16:21:14.945Z",
  "items": [
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "extract": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "date": "2026-12-27T05:05:00.000Z"
+  },
   {
    "id": "news:https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
    "feed": "nasa",
@@ -1791,15 +1800,6 @@
    "image": null,
    "url": "https://www.nasa.gov/image-article/nasas-spacex-crew-13-launches/",
    "date": "2026-10-01T18:05:38.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/news-release/nasas-spacex-crew-13-launches-to-international-space-station/",
-   "feed": "nasa",
-   "title": "NASA’s SpaceX Crew-13 Launches to International Space Station",
-   "extract": "Four crew members of NASA’s SpaceX Crew-13 mission launched at 11:10 a.m. EDT Thursday from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida for a science expedition aboard the International Space Station. “Crew-13 is another demonstration of America’s unmatched capability in human spaceflight…",
-   "image": null,
-   "url": "https://www.nasa.gov/news-release/nasas-spacex-crew-13-launches-to-international-space-station/",
-   "date": "2026-10-01T15:59:24.000Z"
   },
   {
    "id": "news:https://oceanservice.noaa.gov/news/dec26/sapelo-island-50th.html",
