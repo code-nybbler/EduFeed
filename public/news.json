@@ -1,6 +1,51 @@
 {
- "generated": "2026-12-27T16:21:14.945Z",
+ "generated": "2026-12-28T20:11:03.872Z",
  "items": [
+  {
+   "id": "news:https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+   "feed": "nasa",
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "extract": "This year’s final NASA/ESA/CSA James Webb Space Telescope Picture of the Month features a glowing cloudscape from 200,000 light-years away.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
+   "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+   "date": "2026-12-28T15:33:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "feed": "nasa",
+   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+   "extract": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+   "image": null,
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "date": "2026-12-28T15:25:51.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "feed": "nasa",
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "extract": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "date": "2026-12-28T15:13:01.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "extract": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "date": "2026-12-28T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "feed": "nasa",
+   "title": "Counting Down to 2027: Four",
+   "extract": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "date": "2026-12-28T05:01:00.000Z"
+  },
   {
    "id": "news:https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
    "feed": "nasa",
@@ -113,7 +158,7 @@
    "id": "news:https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
    "feed": "nasa",
    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "extract": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after…",
+   "extract": "Editor’s note: This advisory was updated on Dec. 27, 2026, to confirm a third spacewalk will be scheduled no earlier than Tuesday, Dec. 29. For updates follow the space station blog. Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will…",
    "image": null,
    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
    "date": "2026-12-22T21:57:06.000Z"
@@ -149,7 +194,7 @@
    "id": "news:https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
    "feed": "nasa",
    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-   "extract": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "extract": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.…",
    "image": null,
    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
    "date": "2026-12-22T05:05:00.000Z"
@@ -1755,51 +1800,6 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/10/davinci-heat-test-1.jpg",
    "url": "https://www.nasa.gov/image-detail/davinci-heat-test-1/",
    "date": "2026-10-02T19:04:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/centers-and-facilities/langley/nasa-model-wing-lights-up-during-first-pressure-sensitive-paint-tests/",
-   "feed": "nasa",
-   "title": "NASA Model Wing Lights Up During First Pressure Sensitive Paint Tests",
-   "extract": "Groundbreaking tests at NASA’s Langley Research Center in Hampton, Virginia, are paving the way for new wind tunnel capabilities for designing the aircraft technologies of the future. In a first-of-its-kind test in NASA Langley’s Transonic Dynamics Tunnel, researchers used unsteady Pressure Sensitive Paint to study how…",
-   "image": null,
-   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasa-model-wing-lights-up-during-first-pressure-sensitive-paint-tests/",
-   "date": "2026-10-02T16:10:55.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/news-release/nasa-opens-applications-for-next-class-of-flight-directors/",
-   "feed": "nasa",
-   "title": "NASA Opens Applications for Next Class of Flight Directors",
-   "extract": "NASA is seeking leaders for one of the most esteemed positions on Earth for human spaceflight: flight director in mission control at the agency’s Johnson Space Center in Houston. This role is critical to advancing American leadership in space exploration, as NASA paves the way for a sustained human presence on the…",
-   "image": null,
-   "url": "https://www.nasa.gov/news-release/nasa-opens-applications-for-next-class-of-flight-directors/",
-   "date": "2026-10-02T15:49:26.000Z"
-  },
-  {
-   "id": "news:https://science.nasa.gov/earth/earth-observatory/rains-swamp-the-gandak-river/",
-   "feed": "nasa",
-   "title": "Rains Swamp the Gandak River",
-   "extract": "After days of torrential rain, the river rose to record-breaking levels in parts of Nepal and India.",
-   "image": null,
-   "url": "https://science.nasa.gov/earth/earth-observatory/rains-swamp-the-gandak-river/",
-   "date": "2026-10-02T04:01:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/image-detail/nasas-spacex-crew-13-launch-3/",
-   "feed": "nasa",
-   "title": "NASA’s SpaceX Crew-13 Launches",
-   "extract": "A SpaceX Falcon 9 rocket carrying the company's Dragon spacecraft is launched on NASA’s SpaceX Crew-13 mission to the International Space Station with NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov aboard, Thursday,…",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55563235995-2bae0fafbc-o.jpg",
-   "url": "https://www.nasa.gov/image-detail/nasas-spacex-crew-13-launch-3/",
-   "date": "2026-10-01T18:07:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/image-article/nasas-spacex-crew-13-launches/",
-   "feed": "nasa",
-   "title": "NASA’s SpaceX Crew-13 Launches",
-   "extract": "In this Oct. 1, 2026, photo, a SpaceX Falcon 9 rocket and Dragon spacecraft launch from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. The spacecraft is carrying NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut…",
-   "image": null,
-   "url": "https://www.nasa.gov/image-article/nasas-spacex-crew-13-launches/",
-   "date": "2026-10-01T18:05:38.000Z"
   },
   {
    "id": "news:https://oceanservice.noaa.gov/news/dec26/sapelo-island-50th.html",
