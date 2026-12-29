@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T16:21:19.482Z",
+ "generated": "2026-12-29T17:23:54.061Z",
  "cases": [
   {
    "id": "case:27c23132-7aa8-418a-8e65-c42c29454dbc",
@@ -511,6 +511,19 @@
    "topic": "Public corruption",
    "title": "Former Oakland Mayor Sheng Thao, Thao’s Longtime Partner, and Two Local Businessmen Convicted of Bribery and Fraud Offenses",
    "extract": "OAKLAND – A federal jury today convicted Mayor Sheng Thao, her longtime romantic partner Andre Jones, and local businessmen David Trung Duong and Andy Hung Duong of bribery and fraud offenses. The jury’s verdict follows a two-month trial before Chief U.S. District Judge Yvonne Gonzalez Rogers. According to the evidence presented at trial, in the weeks leading up to the City of Oakland mayoral election in November…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-22T12:00:00.000Z"
+  },
+  {
+   "id": "case:fbb7055b-ad16-4e70-9212-0b146b85d244",
+   "status": "convicted",
+   "court": null,
+   "docket": null,
+   "url": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
+   "date": "2026-12-22T12:00:00.000Z",
+   "topic": "Cybercrime",
+   "title": "Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist",
+   "extract": "Alexander Gurevich, 49, a dual Israeli and Russian national, pleaded guilty in the Northern District of California to three counts of money laundering related to his exploitation of the Nomad Bridge’s self-executing computer program, also known as a smart contract, to steal $2.89 million in virtual currency.  “Stealing cryptocurrency by exploiting a flaw is still theft,” said Assistant Attorney General A. Tysen Duva…",
    "source": "U.S. Department of Justice",
    "expires": "2027-12-22T12:00:00.000Z"
   }

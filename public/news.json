@@ -1,6 +1,51 @@
 {
- "generated": "2026-12-28T20:11:03.872Z",
+ "generated": "2026-12-29T17:23:48.912Z",
  "items": [
+  {
+   "id": "news:https://www.nasa.gov/image-detail/chandra-orion-a/",
+   "feed": "nasa",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "extract": "Orion A is a star-forming region that resembles icicles.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
+   "url": "https://www.nasa.gov/image-detail/chandra-orion-a/",
+   "date": "2026-12-29T15:25:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "feed": "nasa",
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "extract": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "date": "2026-12-29T15:23:02.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "extract": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "date": "2026-12-29T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "feed": "nasa",
+   "title": "Counting Down to 2027: Three",
+   "extract": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "date": "2026-12-29T05:00:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "feed": "nasa",
+   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "extract": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis…",
+   "image": null,
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "date": "2026-12-28T20:58:44.000Z"
+  },
   {
    "id": "news:https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
    "feed": "nasa",
@@ -194,7 +239,7 @@
    "id": "news:https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
    "feed": "nasa",
    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-   "extract": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.…",
+   "extract": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
    "image": null,
    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
    "date": "2026-12-22T05:05:00.000Z"
@@ -1755,51 +1800,6 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/10/nhq202610040010orig.jpg",
    "url": "https://www.nasa.gov/image-detail/nasas-inspiration-tour-at-lincoln-financial-field/",
    "date": "2026-10-05T17:45:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/image-article/nasa-testing-aims-at-supercooled-large-droplet-aviation-safety/",
-   "feed": "nasa",
-   "title": "NASA Testing Aims at Supercooled Large Droplet Aviation Safety",
-   "extract": "NASA is leveraging its expertise and enhancing its test facilities to help address a rare but persistent aviation hazard: icing that occurs when aircraft encounter unusually large, very cold water droplets in clouds. The problem, known as “supercooled large droplet icing,” occurs when aircraft fly through clouds…",
-   "image": null,
-   "url": "https://www.nasa.gov/image-article/nasa-testing-aims-at-supercooled-large-droplet-aviation-safety/",
-   "date": "2026-10-05T15:27:23.000Z"
-  },
-  {
-   "id": "news:https://science.nasa.gov/earth/earth-observatory/moon-like-madagascar/",
-   "feed": "nasa",
-   "title": "Moon-Like Madagascar",
-   "extract": "A bright lens of anorthosite, a rock type prevalent on the lunar surface, is cradled within sheared rocks in the country’s south.",
-   "image": null,
-   "url": "https://science.nasa.gov/earth/earth-observatory/moon-like-madagascar/",
-   "date": "2026-10-05T04:01:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/news-release/nasa-astronaut-christina-koch-to-join-nfl-fans-in-philadelphia/",
-   "feed": "nasa",
-   "title": "NASA Astronaut Christina Koch to Join NFL Fans in Philadelphia",
-   "extract": "As part of NASA’s ongoing Inspiration Tour, NASA astronaut Christina Koch will highlight America’s strengths in space exploration and aeronautics innovation at the Philadelphia Eagles vs. Los Angeles Rams game in Philadelphia on Sunday, Oct. 4. A self-proclaimed Philadelphia sports fan, Koch is an explorer and engineer…",
-   "image": null,
-   "url": "https://www.nasa.gov/news-release/nasa-astronaut-christina-koch-to-join-nfl-fans-in-philadelphia/",
-   "date": "2026-10-02T19:54:54.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/missions/station/iss-research/heading-home-nasas-spacex-crew-12-concludes-station-science-mission/",
-   "feed": "nasa",
-   "title": "Heading Home: NASA’s SpaceX Crew-12 Concludes Station Science Mission",
-   "extract": "Editor’s note: This article was updated on October 23, 2026, to swap one of the images. NASA’s SpaceX Crew-12 mission is ending, with the crew scheduled to return in early October. NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos cosmonaut Andrey Fedyaev…",
-   "image": null,
-   "url": "https://www.nasa.gov/missions/station/iss-research/heading-home-nasas-spacex-crew-12-concludes-station-science-mission/",
-   "date": "2026-10-02T19:30:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/image-detail/davinci-heat-test-1/",
-   "feed": "nasa",
-   "title": "NASA's DAVINCI Probe Can Stand the Heat",
-   "extract": "An engineering model of NASA’s DAVINCI (Deep Atmosphere Venus Investigation of Noble gases, Chemistry, and Imaging) descent probe passed a key test that ran from Aug. 28 to Sept. 10, showing it can survive the extreme temperatures of Venus.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/davinci-heat-test-1.jpg",
-   "url": "https://www.nasa.gov/image-detail/davinci-heat-test-1/",
-   "date": "2026-10-02T19:04:00.000Z"
   },
   {
    "id": "news:https://oceanservice.noaa.gov/news/dec26/sapelo-island-50th.html",
