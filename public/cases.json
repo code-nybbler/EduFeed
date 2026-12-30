@@ -1,19 +1,6 @@
 {
- "generated": "2026-12-29T17:23:54.061Z",
+ "generated": "2026-12-30T20:22:58.234Z",
  "cases": [
-  {
-   "id": "case:27c23132-7aa8-418a-8e65-c42c29454dbc",
-   "status": "charged",
-   "court": null,
-   "docket": null,
-   "url": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
-   "date": "2026-12-16T12:00:00.000Z",
-   "topic": "Major fraud",
-   "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
-   "extract": "A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals. “As alleged, this defendant targeted vulnerable Medicare…",
-   "source": "U.S. Department of Justice",
-   "expires": "2026-12-30T12:00:00.000Z"
-  },
   {
    "id": "case:a15fe4ea-8c17-4b0d-ac0f-966e003e7f0d",
    "status": "sentenced",
@@ -394,7 +381,7 @@
    "status": "decision",
    "topic": "Supreme Court",
    "title": "National Republican Senatorial Committee v. Federal Election Comm'n",
-   "extract": "PRELIMINARY PRINT\nVolume 609 U. S. Part 2\nPages 908–957\nOFFICIAL REPORTS\nOF\nTHE SUPREME COURT\nJune 30, 2026\nPage Proof Pending Publication\nREBECCA A. WOMELDORF\nreporter of decisions\nNOTICE: This preliminary print is subject to formal revision before\nthe bound volume is published. Users are",
+   "extract": "The Federal Election Campaign Act (FECA) restricts a political party&#x27;s spending on campaign activities in coordination with candidates. 52 U. S. C. § 30116(d). In 2001, this Court upheld those coordinated-expenditure limits as consistent with the First Amendment. See Federal Election Comm&#x27;n v. Colorado Republican Federal Campaign Comm., 533 U. S. 431 (Colorado II). Petitioners—a group of candidates and poli",
    "url": "https://www.courtlistener.com/opinion/11454455/national-republican-senatorial-committee-v-federal-election-commn/",
    "date": "2026-06-30T00:00:00.000Z",
    "source": "CourtListener (Free Law Project)",
@@ -449,7 +436,7 @@
    "status": "decision",
    "topic": "Supreme Court",
    "title": "National Republican Senatorial Committee v. Federal Election Comm'n",
-   "extract": "(Slip Opinion) OCTOBER TERM, 2025 1\nSyllabus\nNOTE: Where it is feasible, a syllabus (headnote) will be released, as is\nbeing done in connection with this case, at the time the opinion is issued.\nThe syllabus constitutes no part of the opinion of the Court but has been\nprepared by the Reporter of Decisions for the convenience of the reader.\nSee United States v. Detroit",
+   "extract": "The Federal Election Campaign Act (FECA) restricts a political party’s spending on campaign activities in coordination with candidates. 52 U. S. C. §30116(d). In 2001, this Court upheld those coordinated-expenditure limits as consistent with the First Amendment. See Federal Election Comm’n v. Colorado Republican Federal Campaign Comm., 533 U. S. 431 (Colorado II). Petitioners—a group of candidates and political party",
    "url": "https://www.courtlistener.com/opinion/10882240/national-republican-senatorial-committee-v-federal-election-commn/",
    "date": "2026-06-30T00:00:00.000Z",
    "source": "CourtListener (Free Law Project)",
@@ -482,7 +469,7 @@
    "status": "decision",
    "topic": "Supreme Court",
    "title": "Trump v. California",
-   "extract": "Cite as: 609 U. S. ____ (2026) 1\nPer Curiam\nSUPREME COURT OF THE UNITED STATES\n_________________\nNo. 26A124\n_________________\nDONALD J. TRUMP, PRESIDENT OF THE UNITED\nSTATES, ET AL. v. CALIFORNIA, ET AL.\nON APPLICATION FOR STAY\n_________________\nNo. 26A139\n______",
+   "extract": "JUSTICE SOTOMAYOR, with whom JUSTICE KAGAN joins, dissenting.\nToday’s decision does not address whether the President’s attempts to interfere with States’ administration of the November 2026 elections are lawful. Nor does it suggest that the Executive Branch has any constitutional or statutory authority to implement the President’s directives. Instead, t",
    "url": "https://www.courtlistener.com/opinion/10956828/trump-v-california/",
    "date": "2026-08-24T00:00:00.000Z",
    "source": "CourtListener (Free Law Project)",
@@ -526,6 +513,43 @@
    "extract": "Alexander Gurevich, 49, a dual Israeli and Russian national, pleaded guilty in the Northern District of California to three counts of money laundering related to his exploitation of the Nomad Bridge’s self-executing computer program, also known as a smart contract, to steal $2.89 million in virtual currency.  “Stealing cryptocurrency by exploiting a flaw is still theft,” said Assistant Attorney General A. Tysen Duva…",
    "source": "U.S. Department of Justice",
    "expires": "2027-12-22T12:00:00.000Z"
+  },
+  {
+   "id": "case:d7219b3b-67ab-453c-b9f4-ee2cd91586dc",
+   "status": "charged",
+   "court": "mowd",
+   "docket": null,
+   "url": "https://www.justice.gov/usao-wdmo/pr/seven-indicted-public-corruption-and-multimillion-dollar-fraud-scheme",
+   "date": "2026-12-18T12:00:00.000Z",
+   "topic": "Public corruption",
+   "title": "Seven Indicted in Public Corruption and Multimillion-Dollar Fraud Scheme",
+   "extract": "KANSAS CITY, Mo. – Seven individuals have been charged in a 36-count federal indictment alleging a public-corruption, bank-fraud, identity-theft, and money-laundering scheme that generated millions of dollars in fraudulent loan activity and caused losses to more than a dozen financial institutions.  The indictment was returned under seal by a federal grand jury in Kansas City and was unsealed today following an…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-01-01T12:00:00.000Z"
+  },
+  {
+   "id": "case:4d60530d-cdfb-4d49-a803-b6cc7f31d5ce",
+   "status": "convicted",
+   "court": "cacd",
+   "docket": null,
+   "url": "https://www.justice.gov/usao-cdca/pr/senegalese-businessman-pleads-guilty-bribing-foreign-official-helicopter-flight-lakers",
+   "date": "2026-12-18T12:00:00.000Z",
+   "topic": "Public corruption",
+   "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Official with Helicopter Flight to Lakers Game for Lucrative Land Grant",
+   "extract": "LOS ANGELES – A Senegalese national and former Orange County resident who portrayed himself to investors as a wealthy and successful entrepreneur and claimed that he was one of the richest men in Africa has pleaded guilty to paying bribes, including Los Angeles Lakers tickets and a chartered helicopter flight to the game, to a Senegalese government official to obtain a grant of land in Senegal worth millions of…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-18T12:00:00.000Z"
+  },
+  {
+   "id": "case:opinion:11454458",
+   "status": "decision",
+   "topic": "Supreme Court",
+   "title": "Trump v. Cook",
+   "extract": "PRELIMINARY PRINT\nVolume 609 U. S. Part 2\nPages 528–604\nOFFICIAL REPORTS\nOF\nTHE SUPREME COURT\nJune 29, 2026\nPage Proof Pending Publication\nREBECCA A. WOMELDORF\nreporter of decisions\nNOTICE: This preliminary print is subject to formal revision before\nthe bound volume is published. Users are",
+   "url": "https://www.courtlistener.com/opinion/11454458/trump-v-cook/",
+   "date": "2026-06-29T00:00:00.000Z",
+   "source": "CourtListener (Free Law Project)",
+   "expires": "2027-06-29T00:00:00.000Z"
   }
  ],
  "withdrawn": []
