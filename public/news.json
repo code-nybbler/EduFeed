@@ -1,6 +1,42 @@
 {
- "generated": "2026-12-30T20:22:53.340Z",
+ "generated": "2026-12-31T17:20:35.575Z",
  "items": [
+  {
+   "id": "news:https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "feed": "nasa",
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "extract": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket…",
+   "image": null,
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "date": "2026-12-31T15:38:20.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+   "feed": "nasa",
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "extract": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida.",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
+   "url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+   "date": "2026-12-31T15:38:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "feed": "nasa",
+   "title": "APOD: 2026 December 31 – A Year of Launches",
+   "extract": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "date": "2026-12-31T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "feed": "nasa",
+   "title": "Counting Down to 2027: One",
+   "extract": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "date": "2026-12-31T05:00:00.000Z"
+  },
   {
    "id": "news:https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
    "feed": "nasa",
@@ -311,7 +347,7 @@
    "id": "news:https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
    "feed": "nasa",
    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-   "extract": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.…",
+   "extract": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
    "image": null,
    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
    "date": "2026-12-22T05:05:00.000Z"
@@ -1764,42 +1800,6 @@
    "image": null,
    "url": "https://www.nasa.gov/centers-and-facilities/ames/nasa-demonstrates-next-generation-heat-shield-technologies/",
    "date": "2026-10-09T16:59:24.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/image-detail/galaxies-in-a-cosmic-house-of-mirrors/",
-   "feed": "nasa",
-   "title": "Cosmic House of Mirrors",
-   "extract": "This NASA/ESA/CSA James Webb Space Telescope Picture of the Month features galaxies in incredible detail that have been warped and multiplied like they’ve stepped into a house of mirrors.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55558916046-731625cbe5-o.jpg",
-   "url": "https://www.nasa.gov/image-detail/galaxies-in-a-cosmic-house-of-mirrors/",
-   "date": "2026-10-09T14:28:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/image-detail/nasas-spacex-crew-12-splashdown-2/",
-   "feed": "nasa",
-   "title": "Crew-12 Returns to Earth",
-   "extract": "The SpaceX Crew Dragon Freedom spacecraft is seen as it lands with NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos cosmonaut Andrey Fedyaev aboard in the Pacific Ocean off the coast of Los Angeles, Calif., Thursday, Oct. 8, 2026.",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55577377940-a59482db3e-o.jpg",
-   "url": "https://www.nasa.gov/image-detail/nasas-spacex-crew-12-splashdown-2/",
-   "date": "2026-10-08T18:53:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/image-article/crew-12-returns-to-earth/",
-   "feed": "nasa",
-   "title": "Crew-12 Returns to Earth",
-   "extract": "The SpaceX Crew Dragon Freedom spacecraft is seen moments before splashing down in the Pacific Ocean off the coast of California in this Oct. 8, 2026, photograph. Aboard were NASA’s SpaceX Crew-12 members NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos…",
-   "image": null,
-   "url": "https://www.nasa.gov/image-article/crew-12-returns-to-earth/",
-   "date": "2026-10-08T18:52:27.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/news-release/nasas-spacex-crew-12-splashes-down-sets-briefing-to-discuss-mission/",
-   "feed": "nasa",
-   "title": "NASA’s SpaceX Crew‑12 Splashes Down, Sets Briefing to Discuss Mission",
-   "extract": "After more than seven months aboard the International Space Station, NASA’s SpaceX Crew-12 mission safely splashed down Thursday in the Pacific Ocean off the coast of Los Angeles. The crew members will discuss their science mission during a news conference at 3:30 p.m. EDT, Thursday, Oct. 15, at the agency’s Johnson…",
-   "image": null,
-   "url": "https://www.nasa.gov/news-release/nasas-spacex-crew-12-splashes-down-sets-briefing-to-discuss-mission/",
-   "date": "2026-10-08T17:02:28.000Z"
   },
   {
    "id": "news:https://oceanservice.noaa.gov/news/dec26/sapelo-island-50th.html",

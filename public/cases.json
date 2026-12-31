@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:22:58.234Z",
+ "generated": "2026-12-31T17:20:40.060Z",
  "cases": [
   {
    "id": "case:a15fe4ea-8c17-4b0d-ac0f-966e003e7f0d",
@@ -15,19 +15,6 @@
    "expires": "2027-12-17T12:00:00.000Z"
   },
   {
-   "id": "case:25608d9f-a9c3-40ca-94c8-dafd3e4ba2f7",
-   "status": "charged",
-   "court": "flsd",
-   "docket": null,
-   "url": "https://www.justice.gov/usao-sdfl/pr/florida-pharmacies-pharmacy-management-and-owners-agree-pay-113-million-resolve-false",
-   "date": "2026-12-17T12:00:00.000Z",
-   "topic": "Public corruption",
-   "title": "Florida Pharmacies, Pharmacy Management, and Owners Agree to Pay $11.3 Million to Resolve False Claims Act Allegations",
-   "extract": "MIAMI – Seven Florida pharmacies, a pharmacy management company, and their owners have agreed to pay the United States and the State of Florida a total of $11.3 million to resolve allegations that they violated the False Claims Act by paying illegal kickbacks to marketers and submitting false claims to government health care programs for prescription topical creams and other associated products dispensed without…",
-   "source": "U.S. Department of Justice",
-   "expires": "2026-12-31T12:00:00.000Z"
-  },
-  {
    "id": "case:3d2cddea-9ebd-47ba-aef1-3df42a7cef62",
    "status": "sentenced",
    "court": "flmd",
@@ -39,19 +26,6 @@
    "extract": "Orlando, Florida – Colleen Kieran (57, Clermont) has been sentenced by U.S. District Judge Carlos E. Mendoza to eight years and one month in federal prison in connection with a long-running embezzlement scheme. The court also ordered Kieran to pay approximately $3.9 million in restitution and to forfeit an additional $3.9 million. Kieran pleaded guilty on August 19, 2026. United States Attorney Gregory W. Kehoe made…",
    "source": "U.S. Department of Justice",
    "expires": "2027-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "case:fb776ed5-caea-42de-a0c8-03ca43222e93",
-   "status": "charged",
-   "court": null,
-   "docket": null,
-   "url": "https://www.justice.gov/usao-sdil/pr/belleville-bank-teller-accused-embezzling-funds-customer",
-   "date": "2026-12-17T12:00:00.000Z",
-   "topic": "Public corruption",
-   "title": "Belleville bank teller accused of embezzling funds from a customer",
-   "extract": "EAST ST. LOUIS, Ill. – A federal grand jury returned a 7-count indictment charging a Belleville woman for taking more than $17,000 from a customer’s account while employed at the bank. Ebony T. Judson, 36, is facing six counts of embezzlement by a bank employee and one count of aggravated identity theft.  “Customers rely on financial institutions to safeguard their money and personal information,” said U.S. Attorney…",
-   "source": "U.S. Department of Justice",
-   "expires": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "case:cab1bb9d-ffcc-467a-81c2-50862f23d800",
@@ -91,32 +65,6 @@
    "extract": "SPRINGFIELD, Mo. – A Webb City, Mo., man pleaded guilty in federal court today for his embezzlement of union monies, making false statements, and false entry and concealment of union books and records.  Christopher S. Baker, 63, pleaded guilty before U.S. Magistrate Judge David P. Rush to one count of embezzlement of union assets, one misdemeanor count of making false statement of fact, knowing the statement is…",
    "source": "U.S. Department of Justice",
    "expires": "2027-12-17T12:00:00.000Z"
-  },
-  {
-   "id": "case:110ce119-c5c2-4116-a728-fe9d50cbb4d5",
-   "status": "charged",
-   "court": "ksd",
-   "docket": null,
-   "url": "https://www.justice.gov/usao-ks/pr/accountant-indicted-embezzling-employer",
-   "date": "2026-12-17T12:00:00.000Z",
-   "topic": "Public corruption",
-   "title": "Accountant indicted for embezzling from employer",
-   "extract": "KANSAS CITY, KAN. – A federal grand jury in Kansas City, Kansas, returned an indictment charging a Singaporean national with embezzling from her employer.  According to court documents, Sarah Ingram, 64, of Overland Park was indicted on seven counts of wire fraud. Ingram is accused of defrauding a company in Overland Park where she was employed as the chief accounting officer by allegedly transferring a total of…",
-   "source": "U.S. Department of Justice",
-   "expires": "2026-12-31T12:00:00.000Z"
-  },
-  {
-   "id": "case:9f2efac4-5e6f-4133-b999-29d3a69b9d57",
-   "status": "charged",
-   "court": null,
-   "docket": null,
-   "url": "https://www.justice.gov/usao-dc/pr/five-charged-cash-clearance-scheme-sold-access-americas-national-clearance-process",
-   "date": "2026-12-17T12:00:00.000Z",
-   "topic": "Espionage",
-   "title": "Five Charged in ‘Cash-for-Clearance’ Scheme That Sold Access to America’s National Clearance Process",
-   "extract": "casselle_26-mj-235_redacted_affidavit_in_support.pdf WASHINGTON – Five individuals were arrested today for allegedly operating a years-long scheme that sold access to the Secret and Top Secret security clearance process, enabling hundreds of individuals to obtain positions granting access to classified information, announced U.S. Attorney Jeanine Ferris Pirro.  “These defendants put a price tag on access to…",
-   "source": "U.S. Department of Justice",
-   "expires": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "case:61752d78-b63a-420d-84f0-6bfcee68b263",
@@ -550,6 +498,71 @@
    "date": "2026-06-29T00:00:00.000Z",
    "source": "CourtListener (Free Law Project)",
    "expires": "2027-06-29T00:00:00.000Z"
+  },
+  {
+   "id": "case:1ff935a5-7c65-40d6-bf95-b72214cf6c7d",
+   "status": "convicted",
+   "court": null,
+   "docket": null,
+   "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+   "date": "2026-12-28T12:00:00.000Z",
+   "topic": "Major fraud",
+   "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+   "extract": "A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme. “This defendant laundered proceeds for a transnational criminal organization behind a scheme that submitted nearly $3 billion in fraudulent Medicare claims,” said Assistant Attorney General Colin M. McDonald of the Justice…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "case:8bb7ec4d-6a56-432d-996d-92c977f0cf26",
+   "status": "convicted",
+   "court": null,
+   "docket": null,
+   "url": "https://www.justice.gov/usao-nh/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+   "date": "2026-12-28T12:00:00.000Z",
+   "topic": "Major fraud",
+   "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+   "extract": "CONCORD – A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme, U.S. Attorney Erin Creegan and Assistant Attorney General Colin M. McDonald of the Justice Department’s National Fraud Enforcement Division announce. Goga Danelia, 37, of the country of Georgia, pleaded guilty to…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "case:613438f1-54bb-4eb7-aee8-5e3ec90de22b",
+   "status": "charged",
+   "court": null,
+   "docket": null,
+   "url": "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption",
+   "date": "2026-12-28T12:00:00.000Z",
+   "topic": "Cybercrime",
+   "title": "Federal grand jury charges 21 defendants in sweeping financial fraud and bank corruption prosecutions",
+   "extract": "DALLAS — United States Attorney Ryan Raybould announced at a press conference today two separate indictments charging 21 individuals across 44 federal felony counts alleging identity theft, financial fraud and corrupt payments for lending approvals in connection with major financial crimes targeting the integrity of the banking system.  The two enforcement actions include a comprehensive 33-count superseding…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-01-11T12:00:00.000Z"
+  },
+  {
+   "id": "case:03f95f02-f99f-4da8-8303-e13a1c67f2ff",
+   "status": "sentenced",
+   "court": "wawd",
+   "docket": null,
+   "url": "https://www.justice.gov/usao-wdwa/pr/member-korean-american-community-who-held-herself-out-financial-advisor-sentenced",
+   "date": "2026-12-28T12:00:00.000Z",
+   "topic": "Major fraud",
+   "title": "Member of Korean American community who held herself out as financial advisor sentenced to prison for fraud",
+   "extract": "Seattle – A 53-year-old Federal Way, Washington, woman was sentenced today in U.S. District Court in Seattle to 63 months in prison for three counts of wire fraud and two counts of bank fraud in connection with her phony financial advisor scheme, announced Acting U.S. Attorney Charles Neil Floyd. Jenni Yoon Jeong Lee held herself out to members of the Korean community as an investment advisor. In reality, the…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "case:8332e408-e4b4-4ef2-8df7-db6202d86e60",
+   "status": "sentenced",
+   "court": null,
+   "docket": null,
+   "url": "https://www.justice.gov/usao-ndal/pr/vance-woman-sentenced-nine-and-half-years-prison-embezzling-more-10-million-her",
+   "date": "2026-12-28T12:00:00.000Z",
+   "topic": "Public corruption",
+   "title": "Vance Woman Sentenced to Nine-and-a-Half Years in Prison for Embezzling More Than $10 Million From Her Employer",
+   "extract": "BIRMINGHAM, Ala. – A Vance woman has been sentenced for a long-running, sophisticated scheme to embezzle more than $10 million from her employer, announced U.S. Attorney Phillip Williams Jr. U.S. District Court Judge Annemarie C. Axon sentenced Laura Lynn Tucker, 56, to 114 months in prison and ordered her to pay restitution in the amount of $9,657,235. Tucker previously pleaded guilty to six counts of wire fraud…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-28T12:00:00.000Z"
   }
  ],
  "withdrawn": []
