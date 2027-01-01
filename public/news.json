@@ -1,6 +1,42 @@
 {
- "generated": "2026-12-31T17:20:35.575Z",
+ "generated": "2027-01-01T17:35:43.979Z",
  "items": [
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "feed": "nasa",
+   "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+   "extract": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "date": "2027-01-01T05:05:00.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "feed": "nasa",
+   "title": "2027 and Still Counting",
+   "extract": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+   "image": null,
+   "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "date": "2027-01-01T05:00:00.000Z"
+  },
+  {
+   "id": "news:https://www.nasa.gov/news-release/nasa/",
+   "feed": "nasa",
+   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "extract": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and…",
+   "image": null,
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "date": "2027-01-01T03:02:03.000Z"
+  },
+  {
+   "id": "news:https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "feed": "nasa",
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "extract": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a…",
+   "image": null,
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "date": "2026-12-31T17:00:05.000Z"
+  },
   {
    "id": "news:https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
    "feed": "nasa",
@@ -293,7 +329,7 @@
    "id": "news:https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "feed": "nasa",
    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-   "extract": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "extract": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
    "image": null,
    "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "date": "2026-12-23T05:05:00.000Z"
@@ -1764,42 +1800,6 @@
    "image": null,
    "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
    "date": "2026-10-13T13:00:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/news-release/nasa-science-cargo-launch-on-35th-spacex-resupply-mission-to-station/",
-   "feed": "nasa",
-   "title": "NASA Science, Cargo Launch on 35th SpaceX Resupply Mission to Station",
-   "extract": "NASA’s SpaceX 35th commercial resupply mission lifted off at 6:33 a.m. EDT Tuesday aboard a Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida, carrying more than 6,300 pounds of supplies and hardware, bound for the International Space Station. Following its successful launch,…",
-   "image": null,
-   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-on-35th-spacex-resupply-mission-to-station/",
-   "date": "2026-10-13T11:12:18.000Z"
-  },
-  {
-   "id": "news:https://science.nasa.gov/missions/station/nasas-spacex-crs-35-mission-to-launch-health-research/",
-   "feed": "nasa",
-   "title": "NASA’s SpaceX CRS-35 Mission to Launch Health Research",
-   "extract": "NASA experiments focused on human and plant health and drug-resistant organisms will travel to the International Space Station aboard SpaceX’s 35th Commercial Resupply Services mission for the agency from Cape Canaveral Space Force Station in Florida, advancing research that benefits life on Earth and future…",
-   "image": null,
-   "url": "https://science.nasa.gov/missions/station/nasas-spacex-crs-35-mission-to-launch-health-research/",
-   "date": "2026-10-12T17:45:27.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/news-release/nasa-to-conduct-flyover-engage-nfl-fans-at-metlife-stadium/",
-   "feed": "nasa",
-   "title": "NASA to Conduct Flyover, Engage NFL Fans at MetLife Stadium",
-   "extract": "As part of the agency’s Inspiration Tour flyover, NASA Administrator Jared Isaacman will pilot one of three F-5 fighter jets to kick off the New York Jets vs. Cleveland Browns game in East Rutherford, New Jersey, on Sunday, Oct. 11. NASA team members will engage with fans at the agency’s Experience Zone, located at the…",
-   "image": null,
-   "url": "https://www.nasa.gov/news-release/nasa-to-conduct-flyover-engage-nfl-fans-at-metlife-stadium/",
-   "date": "2026-10-10T14:18:59.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/centers-and-facilities/ames/nasa-demonstrates-next-generation-heat-shield-technologies/",
-   "feed": "nasa",
-   "title": "NASA Demonstrates Next-Generation Heat Shield Technologies",
-   "extract": "NASA is testing heat shields that can keep astronauts safe as they return from missions to the Moon and Mars in an unusual way: by taking out the trash. When Northrop Grumman 24th cargo resupply mission for NASA undocked from the International Space Station, it carried a fleet of 12 small, experimental capsules…",
-   "image": null,
-   "url": "https://www.nasa.gov/centers-and-facilities/ames/nasa-demonstrates-next-generation-heat-shield-technologies/",
-   "date": "2026-10-09T16:59:24.000Z"
   },
   {
    "id": "news:https://oceanservice.noaa.gov/news/dec26/sapelo-island-50th.html",

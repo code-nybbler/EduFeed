@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:20:40.060Z",
+ "generated": "2027-01-01T17:35:48.606Z",
  "cases": [
   {
    "id": "case:a15fe4ea-8c17-4b0d-ac0f-966e003e7f0d",
@@ -117,19 +117,6 @@
    "extract": "DENVER – The United States Attorney’s Office for the District of Colorado announces that Sandra Pierce Bacon, 74, of Fredericksburg, Virginia, was convicted by a federal jury on twelve counts of wire fraud. Bacon’s co-conspirator, Chrisheena Shante McGee (also known as Christina Marius), 50, of Atlanta, Georgia, pleaded guilty to one count of conspiracy to commit wire fraud earlier this year. According to the…",
    "source": "U.S. Department of Justice",
    "expires": "2027-12-18T12:00:00.000Z"
-  },
-  {
-   "id": "case:837b35a4-90b4-49d0-a2cf-1a6dc0df4b47",
-   "status": "charged",
-   "court": null,
-   "docket": null,
-   "url": "https://www.justice.gov/usao-sdin/pr/carmel-man-indicted-alleged-1-million-ponzi-scheme",
-   "date": "2026-12-18T12:00:00.000Z",
-   "topic": "Major fraud",
-   "title": "Carmel Man Indicted in Alleged $1 Million Ponzi Scheme",
-   "extract": "INDIANAPOLIS- A federal grand jury has indicted Timothy Craig, 50, of Carmel, on five counts of wire fraud. Craig made his initial appearance in federal court on December 16, 2026. This case was brought as part of the Trump Administration’s Task Force to Eliminate Fraud. According to the indictment, beginning in October 2020, and continuing through March 2022, Craig operated a “Ponzi scheme,” by soliciting…",
-   "source": "U.S. Department of Justice",
-   "expires": "2027-01-01T12:00:00.000Z"
   },
   {
    "id": "case:707e9027-9983-47c8-a831-b0843bdc3da9",
@@ -463,19 +450,6 @@
    "expires": "2027-12-22T12:00:00.000Z"
   },
   {
-   "id": "case:d7219b3b-67ab-453c-b9f4-ee2cd91586dc",
-   "status": "charged",
-   "court": "mowd",
-   "docket": null,
-   "url": "https://www.justice.gov/usao-wdmo/pr/seven-indicted-public-corruption-and-multimillion-dollar-fraud-scheme",
-   "date": "2026-12-18T12:00:00.000Z",
-   "topic": "Public corruption",
-   "title": "Seven Indicted in Public Corruption and Multimillion-Dollar Fraud Scheme",
-   "extract": "KANSAS CITY, Mo. – Seven individuals have been charged in a 36-count federal indictment alleging a public-corruption, bank-fraud, identity-theft, and money-laundering scheme that generated millions of dollars in fraudulent loan activity and caused losses to more than a dozen financial institutions.  The indictment was returned under seal by a federal grand jury in Kansas City and was unsealed today following an…",
-   "source": "U.S. Department of Justice",
-   "expires": "2027-01-01T12:00:00.000Z"
-  },
-  {
    "id": "case:4d60530d-cdfb-4d49-a803-b6cc7f31d5ce",
    "status": "convicted",
    "court": "cacd",
@@ -563,6 +537,19 @@
    "extract": "BIRMINGHAM, Ala. – A Vance woman has been sentenced for a long-running, sophisticated scheme to embezzle more than $10 million from her employer, announced U.S. Attorney Phillip Williams Jr. U.S. District Court Judge Annemarie C. Axon sentenced Laura Lynn Tucker, 56, to 114 months in prison and ordered her to pay restitution in the amount of $9,657,235. Tucker previously pleaded guilty to six counts of wire fraud…",
    "source": "U.S. Department of Justice",
    "expires": "2027-12-28T12:00:00.000Z"
+  },
+  {
+   "id": "case:e79c4394-1d6e-4cb6-b064-1df4101c7767",
+   "status": "convicted",
+   "court": null,
+   "docket": null,
+   "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+   "date": "2026-12-18T12:00:00.000Z",
+   "topic": "Public corruption",
+   "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
+   "extract": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars. As part of the plea agreement, Diallo must pay $1,878,729.31 in restitution to his victims in a related fraud scheme. Diallo…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-18T12:00:00.000Z"
   }
  ],
  "withdrawn": []
