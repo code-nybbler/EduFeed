@@ -1,6 +1,15 @@
 {
- "generated": "2027-01-01T17:35:43.979Z",
+ "generated": "2027-01-02T16:25:44.936Z",
  "items": [
+  {
+   "id": "news:https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+   "feed": "nasa",
+   "title": "APOD: 2027 January 2 – Galaxies in Space",
+   "extract": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+   "image": null,
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+   "date": "2027-01-02T05:05:00.000Z"
+  },
   {
    "id": "news:https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
    "feed": "nasa",
@@ -1791,15 +1800,6 @@
    "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ksc-20261001-ph-spx01-0001orig.jpg",
    "url": "https://www.nasa.gov/image-detail/afs-8-101-1315/",
    "date": "2026-10-13T17:52:00.000Z"
-  },
-  {
-   "id": "news:https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
-   "feed": "nasa",
-   "title": "NASA JPL Testing Readies Voyager Technologies Lander for Moon Mission",
-   "extract": "A commercial lander that will be at the forefront of NASA’s efforts to establish a Moon Base, humanity’s first lunar outpost, has passed a series of critical tests at the agency’s Jet Propulsion Laboratory in Southern California. The tests simulated the extreme temperatures and vacuum of space, as well as the intense…",
-   "image": null,
-   "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
-   "date": "2026-10-13T13:00:00.000Z"
   },
   {
    "id": "news:https://oceanservice.noaa.gov/news/dec26/sapelo-island-50th.html",

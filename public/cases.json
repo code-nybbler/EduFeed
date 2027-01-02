@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:35:48.606Z",
+ "generated": "2027-01-02T16:25:49.402Z",
  "cases": [
   {
    "id": "case:a15fe4ea-8c17-4b0d-ac0f-966e003e7f0d",
@@ -550,6 +550,32 @@
    "extract": "Amadou Kane Diallo, 47, a national of Senegal and former resident of Orange County, California, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA) for paying bribes to Senegalese government officials to obtain a grant of land in Senegal worth millions of dollars. As part of the plea agreement, Diallo must pay $1,878,729.31 in restitution to his victims in a related fraud scheme. Diallo…",
    "source": "U.S. Department of Justice",
    "expires": "2027-12-18T12:00:00.000Z"
+  },
+  {
+   "id": "case:c0ab12b1-f349-4354-8ed3-4fd7cbf01df2",
+   "status": "sentenced",
+   "court": null,
+   "docket": null,
+   "url": "https://www.justice.gov/usao-mn/pr/chanhassen-man-sentenced-41-months-prison-wire-fraud-and-embezzling-4-million-employer",
+   "date": "2026-12-29T12:00:00.000Z",
+   "topic": "Public corruption",
+   "title": "Chanhassen Man Sentenced to 41 Months in Prison for Wire Fraud and Embezzling $4 Million from Employer",
+   "extract": "ST. PAUL – United States Attorney Daniel N. Rosen announced that Paul Joseph Kroes, 42, of Chanhassen, Minnesota, was sentenced to 41 months in prison for one count of wire fraud and was ordered to pay restitution of approximately $4 million to his employer. He was sentenced before U.S. District Judge Paul A. Magnuson on December 29, 2026 (Case No. 26-cr-136), and he previously pleaded guilty on August 27, 2026.…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-29T12:00:00.000Z"
+  },
+  {
+   "id": "case:flsd:1:23-cr-20464",
+   "status": "convicted",
+   "court": "flsd",
+   "docket": "1:23-cr-20464",
+   "url": "https://www.justice.gov/usao-sdfl/pr/justice-department-secures-revocation-us-citizenship-convicted-cuban-spy",
+   "date": "2026-12-29T12:00:00.000Z",
+   "topic": "Espionage",
+   "title": "Justice Department Secures Revocation of U.S. Citizenship of Convicted Cuban Spy",
+   "extract": "MIAMI – The U.S. Department of Justice has secured the revocation of the U.S. citizenship of Victor Manuel Rocha, a former U.S. ambassador and senior government official who secretly served as a Cuban spy for decades.  The U.S. District Court for the Southern District of Florida entered a judgment revoking Rocha’s naturalization, which he obtained in 1978.  “Rocha obtained American citizenship through lies while he…",
+   "source": "U.S. Department of Justice",
+   "expires": "2027-12-29T12:00:00.000Z"
   }
  ],
  "withdrawn": []
